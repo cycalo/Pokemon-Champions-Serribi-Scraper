@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-11-23T17:45:45+00:00",
+  "scraped_at": "2026-11-30T18:44:52+00:00",
   "new_abilities": [
     {
       "slug": "piercingdrill",
@@ -286,6 +286,22 @@
           "slug": "snowwarning",
           "name": "Snow Warning",
           "url": "https://www.serebii.net/abilitydex/snowwarning.shtml"
+        }
+      ]
+    },
+    {
+      "national_dex": 485,
+      "pokemon": "Mega Heatran",
+      "pokemon_slug": "heatran",
+      "types": [
+        "fire",
+        "steel"
+      ],
+      "abilities": [
+        {
+          "slug": "watercompaction",
+          "name": "Water Compaction",
+          "url": "https://www.serebii.net/abilitydex/watercompaction.shtml"
         }
       ]
     },
@@ -652,6 +668,36 @@
           "url": "https://www.serebii.net/abilitydex/adaptability.shtml"
         }
       ]
+    },
+    {
+      "national_dex": 978,
+      "pokemon": "Mega Tatsugiri",
+      "pokemon_slug": "tatsugiri",
+      "types": [
+        "dragon",
+        "water"
+      ],
+      "abilities": []
+    },
+    {
+      "national_dex": 978,
+      "pokemon": "Mega Tatsugiri",
+      "pokemon_slug": "tatsugiri",
+      "types": [
+        "dragon",
+        "water"
+      ],
+      "abilities": []
+    },
+    {
+      "national_dex": 978,
+      "pokemon": "Mega Tatsugiri",
+      "pokemon_slug": "tatsugiri",
+      "types": [
+        "dragon",
+        "water"
+      ],
+      "abilities": []
     },
     {
       "national_dex": 998,

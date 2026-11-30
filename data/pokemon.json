@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-11-23T17:53:10+00:00",
-  "count": 231,
+  "scraped_at": "2026-11-30T18:52:52+00:00",
+  "count": 234,
   "pokemon": [
     {
       "slug": "venusaur",
@@ -96870,6 +96870,125 @@
       "page_url": "https://www.serebii.net/pokedex-champions/rotom/",
       "sprite": "https://www.serebii.net/pokemonhome/pokemon/small/479.png",
       "sprite_path": "images/pokemon/479.png"
+    },
+    {
+      "slug": "heatran",
+      "name": "Heatran",
+      "national_dex": 485,
+      "types": [
+        "fire",
+        "steel"
+      ],
+      "abilities": [
+        {
+          "slug": "flashfire",
+          "name": "Flash Fire",
+          "url": "https://www.serebii.net/abilitydex/flashfire.shtml",
+          "description": "Activates when user is hit by a damaging Fire-type move (including Fire-type Hidden Power). Once activated, user’s Fire-type moves deal 1.5 times damage. While this ability is in effect, this Pokémon is immune to damage from Fire-type attacks and Fire-type Hidden Power (accuracy and effect from these moves are ignored). For Fire-type Pokémon with this ability, Will-O-Wisp activates this ability without having an effect."
+        },
+        {
+          "slug": "flamebody",
+          "name": "Flame Body",
+          "url": "https://www.serebii.net/abilitydex/flamebody.shtml",
+          "description": "The opponent has a 30% chance of being induced with Burn when using an attack, that requires physical contact, against this Pokémon."
+        }
+      ],
+      "stats": {
+        "base": {
+          "hp": 166,
+          "attack": 110,
+          "defense": 126,
+          "sp_attack": 150,
+          "sp_defense": 126,
+          "speed": 97
+        },
+        "total": 775,
+        "mainline": {
+          "base": {
+            "hp": 91,
+            "attack": 90,
+            "defense": 106,
+            "sp_attack": 130,
+            "sp_defense": 106,
+            "speed": 77
+          },
+          "total": 600
+        }
+      },
+      "type_effectiveness": {
+        "normal": 0.5,
+        "fire": 1.0,
+        "water": 2.0,
+        "electric": 1.0,
+        "grass": 0.25,
+        "ice": 0.25,
+        "fighting": 2.0,
+        "poison": 0.0,
+        "ground": 4.0,
+        "flying": 0.5,
+        "psychic": 0.5,
+        "bug": 0.25,
+        "rock": 1.0,
+        "ghost": 1.0,
+        "dragon": 0.5,
+        "dark": 1.0,
+        "steel": 0.25,
+        "fairy": 0.25
+      },
+      "classification": "Lava Dome Pokémon",
+      "height": "5'07\" 1.7m",
+      "weight": "948.0lbs 430kg",
+      "gender_ratio": "Male ♂ : 50% Female ♀ : 50%",
+      "other_names": "Japan : Heatran ヒードラン French : Heatran German : Heatran Korean : 히드런",
+      "forms": [
+        {
+          "name": "Mega Heatran",
+          "types": [
+            "fire",
+            "steel"
+          ],
+          "abilities": [
+            {
+              "slug": "watercompaction",
+              "name": "Water Compaction",
+              "url": "https://www.serebii.net/abilitydex/watercompaction.shtml",
+              "description": "Increases Defense by 2 stages every time it is hit by a Water-type move"
+            }
+          ],
+          "stats": {
+            "base": {
+              "hp": 166,
+              "attack": 140,
+              "defense": 126,
+              "sp_attack": 195,
+              "sp_defense": 161,
+              "speed": 87
+            },
+            "total": 875,
+            "mainline": {
+              "base": {
+                "hp": 91,
+                "attack": 120,
+                "defense": 106,
+                "sp_attack": 175,
+                "sp_defense": 141,
+                "speed": 67
+              },
+              "total": 700
+            }
+          },
+          "type_effectiveness": null,
+          "classification": "Lava Dome Pokémon",
+          "height": "9'02\" 2.8m",
+          "weight": "1256.6lbs 570kg",
+          "is_mega": true,
+          "sprite_path": "images/pokemon/485-m.png"
+        }
+      ],
+      "moves": [],
+      "page_url": "https://www.serebii.net/pokedex-champions/heatran/",
+      "sprite": "https://www.serebii.net/pokemonhome/pokemon/small/485.png",
+      "sprite_path": "images/pokemon/485.png"
     },
     {
       "slug": "serperior",
@@ -204004,6 +204123,291 @@
       "page_url": "https://www.serebii.net/pokedex-champions/houndstone/",
       "sprite": "https://www.serebii.net/pokemonhome/pokemon/small/972.png",
       "sprite_path": "images/pokemon/972.png"
+    },
+    {
+      "slug": "dondozo",
+      "name": "Dondozo",
+      "national_dex": 977,
+      "types": [
+        "water"
+      ],
+      "abilities": [
+        {
+          "slug": "unaware",
+          "name": "Unaware",
+          "url": "https://www.serebii.net/abilitydex/unaware.shtml",
+          "description": "Foe’s stat modifications are ignored."
+        },
+        {
+          "slug": "oblivious",
+          "name": "Oblivious",
+          "url": "https://www.serebii.net/abilitydex/oblivious.shtml",
+          "description": "The Pokémon cannot be under the Attract condition, Intimidated, or be taunted, while having this ability."
+        },
+        {
+          "slug": "waterveil",
+          "name": "Water Veil",
+          "url": "https://www.serebii.net/abilitydex/waterveil.shtml",
+          "description": "This Pokémon cannot be Burned while having this ability."
+        }
+      ],
+      "stats": {
+        "base": {
+          "hp": 225,
+          "attack": 120,
+          "defense": 135,
+          "sp_attack": 85,
+          "sp_defense": 85,
+          "speed": 55
+        },
+        "total": 705,
+        "mainline": {
+          "base": {
+            "hp": 150,
+            "attack": 100,
+            "defense": 115,
+            "sp_attack": 65,
+            "sp_defense": 65,
+            "speed": 35
+          },
+          "total": 530
+        }
+      },
+      "type_effectiveness": {
+        "normal": 1.0,
+        "fire": 0.5,
+        "water": 0.5,
+        "electric": 2.0,
+        "grass": 2.0,
+        "ice": 0.5,
+        "fighting": 1.0,
+        "poison": 1.0,
+        "ground": 1.0,
+        "flying": 1.0,
+        "psychic": 1.0,
+        "bug": 1.0,
+        "rock": 1.0,
+        "ghost": 1.0,
+        "dragon": 1.0,
+        "dark": 1.0,
+        "steel": 0.5,
+        "fairy": 1.0
+      },
+      "classification": "Big Catfish Pokémon",
+      "height": "39'04\" 12m",
+      "weight": "485.0lbs 220kg",
+      "gender_ratio": "Male ♂ : 50% Female ♀ : 50%",
+      "other_names": "Japan : Heyrusha ヘイラッシャ French : Oyacata German : Heerashai Korean : 어써러셔",
+      "forms": [],
+      "moves": [],
+      "page_url": "https://www.serebii.net/pokedex-champions/dondozo/",
+      "sprite": "https://www.serebii.net/pokemonhome/pokemon/small/977.png",
+      "sprite_path": "images/pokemon/977.png"
+    },
+    {
+      "slug": "tatsugiri",
+      "name": "Tatsugiri",
+      "national_dex": 978,
+      "types": [
+        "dragon",
+        "water"
+      ],
+      "abilities": [
+        {
+          "slug": "commander",
+          "name": "Commander",
+          "url": "https://www.serebii.net/abilitydex/commander.shtml",
+          "description": "Tatsugiri will go into Dondozo's mouth and be unable to be damaged from attacks. Dondozo can no longer switch out. Dondozo's stats all raise by 2 stages"
+        },
+        {
+          "slug": "stormdrain",
+          "name": "Storm Drain",
+          "url": "https://www.serebii.net/abilitydex/stormdrain.shtml",
+          "description": "Water-type moves are drawn to this Pokémon. Water-type moves will do no damage and the Pokémon's SP ATK is raised one stage"
+        }
+      ],
+      "stats": {
+        "base": {
+          "hp": 143,
+          "attack": 70,
+          "defense": 80,
+          "sp_attack": 140,
+          "sp_defense": 115,
+          "speed": 102
+        },
+        "total": 650,
+        "mainline": {
+          "base": {
+            "hp": 68,
+            "attack": 50,
+            "defense": 60,
+            "sp_attack": 120,
+            "sp_defense": 95,
+            "speed": 82
+          },
+          "total": 475
+        }
+      },
+      "type_effectiveness": {
+        "normal": 1.0,
+        "fire": 0.25,
+        "water": 0.25,
+        "electric": 1.0,
+        "grass": 1.0,
+        "ice": 1.0,
+        "fighting": 1.0,
+        "poison": 1.0,
+        "ground": 1.0,
+        "flying": 1.0,
+        "psychic": 1.0,
+        "bug": 1.0,
+        "rock": 1.0,
+        "ghost": 1.0,
+        "dragon": 2.0,
+        "dark": 1.0,
+        "steel": 0.5,
+        "fairy": 2.0
+      },
+      "classification": "Mimicry Pokémon",
+      "height": "1'00\" 0.3m",
+      "weight": "17.6lbs 8kg",
+      "gender_ratio": "Male ♂ : 50% Female ♀ : 50%",
+      "other_names": "Japan : Syaritatsu シャリタツ French : Nigirigon German : Nigiragi Korean : 싸리용",
+      "forms": [
+        {
+          "name": "Mega Tatsugiri",
+          "types": [
+            "dragon",
+            "water"
+          ],
+          "abilities": [
+            {
+              "slug": "",
+              "name": "",
+              "url": "https://www.serebii.net/abilitydex/.shtml",
+              "description": null
+            }
+          ],
+          "stats": {
+            "base": {
+              "hp": 143,
+              "attack": 85,
+              "defense": 110,
+              "sp_attack": 155,
+              "sp_defense": 145,
+              "speed": 112
+            },
+            "total": 750,
+            "mainline": {
+              "base": {
+                "hp": 68,
+                "attack": 65,
+                "defense": 90,
+                "sp_attack": 135,
+                "sp_defense": 125,
+                "speed": 92
+              },
+              "total": 575
+            }
+          },
+          "type_effectiveness": null,
+          "classification": "Mimicry Pokémon",
+          "height": "2'00\" 0.6m",
+          "weight": "52.9lbs 24kg",
+          "is_mega": true,
+          "sprite_path": "images/pokemon/978-ms.png"
+        },
+        {
+          "name": "Mega Tatsugiri",
+          "types": [
+            "dragon",
+            "water"
+          ],
+          "abilities": [
+            {
+              "slug": "",
+              "name": "",
+              "url": "https://www.serebii.net/abilitydex/.shtml",
+              "description": null
+            }
+          ],
+          "stats": {
+            "base": {
+              "hp": 143,
+              "attack": 85,
+              "defense": 110,
+              "sp_attack": 155,
+              "sp_defense": 145,
+              "speed": 112
+            },
+            "total": 750,
+            "mainline": {
+              "base": {
+                "hp": 68,
+                "attack": 65,
+                "defense": 90,
+                "sp_attack": 135,
+                "sp_defense": 125,
+                "speed": 92
+              },
+              "total": 575
+            }
+          },
+          "type_effectiveness": null,
+          "classification": "Mimicry Pokémon",
+          "height": "2'00\" 0.6m",
+          "weight": "52.9lbs 24kg",
+          "is_mega": true,
+          "sprite_path": "images/pokemon/978-ms.png"
+        },
+        {
+          "name": "Mega Tatsugiri",
+          "types": [
+            "dragon",
+            "water"
+          ],
+          "abilities": [
+            {
+              "slug": "",
+              "name": "",
+              "url": "https://www.serebii.net/abilitydex/.shtml",
+              "description": null
+            }
+          ],
+          "stats": {
+            "base": {
+              "hp": 143,
+              "attack": 85,
+              "defense": 110,
+              "sp_attack": 155,
+              "sp_defense": 145,
+              "speed": 112
+            },
+            "total": 750,
+            "mainline": {
+              "base": {
+                "hp": 68,
+                "attack": 65,
+                "defense": 90,
+                "sp_attack": 135,
+                "sp_defense": 125,
+                "speed": 92
+              },
+              "total": 575
+            }
+          },
+          "type_effectiveness": null,
+          "classification": "Mimicry Pokémon",
+          "height": "2'00\" 0.6m",
+          "weight": "52.9lbs 24kg",
+          "is_mega": true,
+          "sprite_path": "images/pokemon/978-ms.png"
+        }
+      ],
+      "moves": [],
+      "page_url": "https://www.serebii.net/pokedex-champions/tatsugiri/",
+      "sprite": "https://www.serebii.net/pokemonhome/pokemon/small/978.png",
+      "sprite_path": "images/pokemon/978.png"
     },
     {
       "slug": "annihilape",
