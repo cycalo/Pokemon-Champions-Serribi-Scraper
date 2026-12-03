@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-03T18:32:04+00:00",
+  "scraped_at": "2026-12-03T19:48:58+00:00",
   "new_abilities": [
     {
       "slug": "piercingdrill",
@@ -230,6 +230,38 @@
           "slug": "sharpness",
           "name": "Sharpness",
           "url": "https://www.serebii.net/abilitydex/sharpness.shtml"
+        }
+      ]
+    },
+    {
+      "national_dex": 380,
+      "pokemon": "Mega Latias",
+      "pokemon_slug": "latias",
+      "types": [
+        "dragon",
+        "psychic"
+      ],
+      "abilities": [
+        {
+          "slug": "levitate",
+          "name": "Levitate",
+          "url": "https://www.serebii.net/abilitydex/levitate.shtml"
+        }
+      ]
+    },
+    {
+      "national_dex": 381,
+      "pokemon": "Mega Latios",
+      "pokemon_slug": "latios",
+      "types": [
+        "dragon",
+        "psychic"
+      ],
+      "abilities": [
+        {
+          "slug": "levitate",
+          "name": "Levitate",
+          "url": "https://www.serebii.net/abilitydex/levitate.shtml"
         }
       ]
     },

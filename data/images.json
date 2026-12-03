@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-03T18:38:16+00:00",
+  "scraped_at": "2026-12-03T19:54:57+00:00",
   "summary": {
     "pokemon": {
       "total": 357,
@@ -1034,7 +1034,7 @@
       "is_mega": false,
       "source_url": "https://www.serebii.net/pokemonhome/pokemon/small/326.png",
       "sprite_path": "images/pokemon/326.png",
-      "status": "downloaded"
+      "status": "skipped"
     },
     {
       "slug": "flygon",
@@ -1043,7 +1043,7 @@
       "is_mega": false,
       "source_url": "https://www.serebii.net/pokemonhome/pokemon/small/330.png",
       "sprite_path": "images/pokemon/330.png",
-      "status": "downloaded"
+      "status": "skipped"
     },
     {
       "slug": "altaria",
@@ -1070,7 +1070,7 @@
       "is_mega": false,
       "source_url": "https://www.serebii.net/pokemonhome/pokemon/small/335.png",
       "sprite_path": "images/pokemon/335.png",
-      "status": "downloaded"
+      "status": "skipped"
     },
     {
       "slug": "seviper",
@@ -1079,7 +1079,7 @@
       "is_mega": false,
       "source_url": "https://www.serebii.net/pokemonhome/pokemon/small/336.png",
       "sprite_path": "images/pokemon/336.png",
-      "status": "downloaded"
+      "status": "skipped"
     },
     {
       "slug": "milotic",
@@ -1106,7 +1106,7 @@
       "is_mega": false,
       "source_url": "https://www.serebii.net/pokemonhome/pokemon/small/352.png",
       "sprite_path": "images/pokemon/352.png",
-      "status": "downloaded"
+      "status": "skipped"
     },
     {
       "slug": "banette",
@@ -1232,7 +1232,7 @@
       "is_mega": false,
       "source_url": "https://www.serebii.net/pokemonhome/pokemon/small/377.png",
       "sprite_path": "images/pokemon/377.png",
-      "status": "downloaded"
+      "status": "skipped"
     },
     {
       "slug": "regice",
@@ -1241,7 +1241,7 @@
       "is_mega": false,
       "source_url": "https://www.serebii.net/pokemonhome/pokemon/small/378.png",
       "sprite_path": "images/pokemon/378.png",
-      "status": "downloaded"
+      "status": "skipped"
     },
     {
       "slug": "registeel",
@@ -1250,7 +1250,7 @@
       "is_mega": false,
       "source_url": "https://www.serebii.net/pokemonhome/pokemon/small/379.png",
       "sprite_path": "images/pokemon/379.png",
-      "status": "downloaded"
+      "status": "skipped"
     },
     {
       "slug": "latias",
@@ -1259,7 +1259,7 @@
       "is_mega": false,
       "source_url": "https://www.serebii.net/pokemonhome/pokemon/small/380.png",
       "sprite_path": "images/pokemon/380.png",
-      "status": "downloaded"
+      "status": "skipped"
     },
     {
       "slug": "latias",
@@ -1268,7 +1268,7 @@
       "is_mega": true,
       "source_url": "https://www.serebii.net/pokemonhome/pokemon/small/380-m.png",
       "sprite_path": "images/pokemon/380-m.png",
-      "status": "downloaded"
+      "status": "skipped"
     },
     {
       "slug": "latios",
@@ -1277,7 +1277,7 @@
       "is_mega": false,
       "source_url": "https://www.serebii.net/pokemonhome/pokemon/small/381.png",
       "sprite_path": "images/pokemon/381.png",
-      "status": "downloaded"
+      "status": "skipped"
     },
     {
       "slug": "latios",
@@ -1286,7 +1286,7 @@
       "is_mega": true,
       "source_url": "https://www.serebii.net/pokemonhome/pokemon/small/381-m.png",
       "sprite_path": "images/pokemon/381-m.png",
-      "status": "downloaded"
+      "status": "skipped"
     },
     {
       "slug": "torterra",
@@ -1547,7 +1547,7 @@
       "is_mega": false,
       "source_url": "https://www.serebii.net/pokemonhome/pokemon/small/474.png",
       "sprite_path": "images/pokemon/474.png",
-      "status": "downloaded"
+      "status": "skipped"
     },
     {
       "slug": "gallade",
@@ -1619,7 +1619,7 @@
       "is_mega": false,
       "source_url": "https://www.serebii.net/pokemonhome/pokemon/small/486.png",
       "sprite_path": "images/pokemon/486.png",
-      "status": "downloaded"
+      "status": "skipped"
     },
     {
       "slug": "serperior",
@@ -1934,7 +1934,7 @@
       "is_mega": false,
       "source_url": "https://www.serebii.net/pokemonhome/pokemon/small/615.png",
       "sprite_path": "images/pokemon/615.png",
-      "status": "downloaded"
+      "status": "skipped"
     },
     {
       "slug": "stunfisk",
@@ -1997,7 +1997,7 @@
       "is_mega": false,
       "source_url": "https://www.serebii.net/pokemonhome/pokemon/small/638.png",
       "sprite_path": "images/pokemon/638.png",
-      "status": "downloaded"
+      "status": "skipped"
     },
     {
       "slug": "terrakion",
@@ -2006,7 +2006,7 @@
       "is_mega": false,
       "source_url": "https://www.serebii.net/pokemonhome/pokemon/small/639.png",
       "sprite_path": "images/pokemon/639.png",
-      "status": "downloaded"
+      "status": "skipped"
     },
     {
       "slug": "virizion",
@@ -2015,7 +2015,7 @@
       "is_mega": false,
       "source_url": "https://www.serebii.net/pokemonhome/pokemon/small/640.png",
       "sprite_path": "images/pokemon/640.png",
-      "status": "downloaded"
+      "status": "skipped"
     },
     {
       "slug": "chesnaught",
@@ -2825,7 +2825,7 @@
       "is_mega": false,
       "source_url": "https://www.serebii.net/pokemonhome/pokemon/small/894.png",
       "sprite_path": "images/pokemon/894.png",
-      "status": "downloaded"
+      "status": "skipped"
     },
     {
       "slug": "regidrago",
@@ -2834,7 +2834,7 @@
       "is_mega": false,
       "source_url": "https://www.serebii.net/pokemonhome/pokemon/small/895.png",
       "sprite_path": "images/pokemon/895.png",
-      "status": "downloaded"
+      "status": "skipped"
     },
     {
       "slug": "wyrdeer",
@@ -2996,7 +2996,7 @@
       "is_mega": false,
       "source_url": "https://www.serebii.net/pokemonhome/pokemon/small/945.png",
       "sprite_path": "images/pokemon/945.png",
-      "status": "downloaded"
+      "status": "skipped"
     },
     {
       "slug": "scovillain",
@@ -3086,7 +3086,7 @@
       "is_mega": false,
       "source_url": "https://www.serebii.net/pokemonhome/pokemon/small/973.png",
       "sprite_path": "images/pokemon/973.png",
-      "status": "downloaded"
+      "status": "skipped"
     },
     {
       "slug": "dondozo",
@@ -3221,7 +3221,7 @@
       "is_mega": false,
       "source_url": "https://www.serebii.net/pokemonhome/pokemon/small/978-d.png",
       "sprite_path": "images/pokemon/978-d.png",
-      "status": "downloaded"
+      "status": "skipped"
     },
     {
       "slug": "tatsugiri",
@@ -3230,7 +3230,7 @@
       "is_mega": false,
       "source_url": "https://www.serebii.net/pokemonhome/pokemon/small/978-s.png",
       "sprite_path": "images/pokemon/978-s.png",
-      "status": "downloaded"
+      "status": "skipped"
     }
   ],
   "types": [
@@ -3373,7 +3373,7 @@
       "name": "Adrenaline Orb",
       "source_url": "https://www.serebii.net/itemdex/sprites/sv/adrenalineorb.png",
       "sprite_path": "images/items/adrenaline-orb.png",
-      "status": "downloaded"
+      "status": "skipped"
     },
     {
       "slug": "aerodactylite",
@@ -3429,7 +3429,7 @@
       "name": "Assault Vest",
       "source_url": "https://www.serebii.net/itemdex/sprites/sv/assaultvest.png",
       "sprite_path": "images/items/assault-vest.png",
-      "status": "downloaded"
+      "status": "skipped"
     },
     {
       "slug": "audinite",
@@ -3611,7 +3611,7 @@
       "name": "Choice Band",
       "source_url": "https://www.serebii.net/itemdex/sprites/sv/choiceband.png",
       "sprite_path": "images/items/choice-band.png",
-      "status": "downloaded"
+      "status": "skipped"
     },
     {
       "slug": "choice-scarf",
@@ -3625,7 +3625,7 @@
       "name": "Choice Specs",
       "source_url": "https://www.serebii.net/itemdex/sprites/sv/choicespecs.png",
       "sprite_path": "images/items/choice-specs.png",
-      "status": "downloaded"
+      "status": "skipped"
     },
     {
       "slug": "chople-berry",
@@ -3828,7 +3828,7 @@
       "name": "Flame Orb",
       "source_url": "https://www.serebii.net/itemdex/sprites/sv/flameorb.png",
       "sprite_path": "images/items/flame-orb.png",
-      "status": "downloaded"
+      "status": "skipped"
     },
     {
       "slug": "floettite",
@@ -4010,7 +4010,7 @@
       "name": "Heatranite",
       "source_url": "https://www.serebii.net/itemdex/sprites/heatranite.png",
       "sprite_path": "images/items/heatranite.png",
-      "status": "downloaded"
+      "status": "skipped"
     },
     {
       "slug": "heracronite",
@@ -4080,14 +4080,14 @@
       "name": "Latiasite",
       "source_url": "https://www.serebii.net/itemdex/sprites/latiasite.png",
       "sprite_path": "images/items/latiasite.png",
-      "status": "downloaded"
+      "status": "skipped"
     },
     {
       "slug": "latiosite",
       "name": "Latiosite",
       "source_url": "https://www.serebii.net/itemdex/sprites/latiosite.png",
       "sprite_path": "images/items/latiosite.png",
-      "status": "downloaded"
+      "status": "skipped"
     },
     {
       "slug": "leek",
@@ -4255,7 +4255,7 @@
       "name": "Mirror Herb",
       "source_url": "https://www.serebii.net/itemdex/sprites/sv/mirrorherb.png",
       "sprite_path": "images/items/mirror-herb.png",
-      "status": "downloaded"
+      "status": "skipped"
     },
     {
       "slug": "misty-seed",
@@ -4654,7 +4654,7 @@
       "name": "Special Pokemon Guaranteed Ticket",
       "source_url": "https://www.serebii.net/itemdex/sprites/specialpokemonguaranteedticket.png",
       "sprite_path": "images/items/special-pokemon-guaranteed-ticket.png",
-      "status": "downloaded"
+      "status": "skipped"
     },
     {
       "slug": "spell-tag",
@@ -4710,7 +4710,7 @@
       "name": "Tatsugirinite",
       "source_url": "https://www.serebii.net/itemdex/sprites/tatsugirinite.png",
       "sprite_path": "images/items/tatsugirinite.png",
-      "status": "downloaded"
+      "status": "skipped"
     },
     {
       "slug": "teammate-ticket",
@@ -4738,7 +4738,7 @@
       "name": "Toxic Orb",
       "source_url": "https://www.serebii.net/itemdex/sprites/sv/toxicorb.png",
       "sprite_path": "images/items/toxic-orb.png",
-      "status": "downloaded"
+      "status": "skipped"
     },
     {
       "slug": "training-ticket",
@@ -4794,7 +4794,7 @@
       "name": "Weakness Policy",
       "source_url": "https://www.serebii.net/itemdex/sprites/sv/weaknesspolicy.png",
       "sprite_path": "images/items/weakness-policy.png",
-      "status": "downloaded"
+      "status": "skipped"
     },
     {
       "slug": "white-herb",

@@ -135,7 +135,9 @@ def _scrape_mega_abilities(url: str = MEGA_ABILITIES_URL) -> list[dict[str, Any]
 
 def scrape_abilities() -> dict[str, Any]:
     """Returns both Champions-exclusive new abilities and the mega->ability mapping."""
+    from .manual_facts import apply_manual_mega_abilities
+
     return {
         "new_abilities": _scrape_new_abilities(),
-        "mega_abilities": _scrape_mega_abilities(),
+        "mega_abilities": apply_manual_mega_abilities(_scrape_mega_abilities()),
     }

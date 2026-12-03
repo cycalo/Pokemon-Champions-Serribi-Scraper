@@ -325,6 +325,9 @@ def scrape_items(
         item.pop("page_url", None)
 
     apply_ingame_shop_facts(flat_items)
+    from .manual_facts import apply_manual_item_facts
+
+    apply_manual_item_facts(flat_items)
 
     if missing_sprite or missing_effect or failed:
         print(

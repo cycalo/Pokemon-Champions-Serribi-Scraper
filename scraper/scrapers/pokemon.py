@@ -2363,6 +2363,10 @@ def scrape_pokemon(*, sleep_between: float = 1.5, limit: Optional[int] = None) -
             _sync_tatsugiri_listing(listing, mon)
             break
 
+    from .manual_facts import apply_manual_pokemon_facts
+
+    apply_manual_pokemon_facts(pokedex)
+
     return {
         "pokedex": pokedex,
         "listing": listing,

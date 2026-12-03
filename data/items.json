@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-03T18:32:04+00:00",
+  "scraped_at": "2026-12-03T19:48:58+00:00",
   "count": 213,
   "categories": [
     "Berries",
@@ -1182,7 +1182,7 @@
       "slug": "mirror-herb",
       "name": "Mirror Herb",
       "category": "Hold Items",
-      "effect": "This item will make the holder's stats raise the same as the opponent one time.In Picnics, if a Pokémon is holding this item and has a spare moves slot, and is in the Picnic with a Pokémon that knows one of the Pokémon's Egg Moves, it will learn that Egg Move even if the other Pokémon is not part of its Egg Group",
+      "effect": "When an opponent's stats are boosted, this item allows the holder to boost its own stats in the exact same way. Disappears for the duration of the battle after a single use.",
       "location": "Shop 700 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/sv/mirrorherb.png",
       "sprite_path": "images/items/mirror-herb.png"
