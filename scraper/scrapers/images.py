@@ -277,8 +277,14 @@ def _resolve_form_sprite_path(
     fallback_paths: list[str],
     fallback_index: int,
     url_to_local: Optional[dict[str, str]] = None,
+    mega_paths: Optional[set[str]] = None,
 ) -> tuple[Optional[str], int]:
-    """Pick the best sprite path for one ``forms[]`` entry."""
+    """Pick the best sprite path for one ``forms[]`` entry.
+
+    A non-Mega form with no sprite of its own keeps the species sprite. It must
+    not consume the next listing row when that row is a Mega (Battle Bond
+    Greninja looks like Greninja, not Mega Greninja).
+    """
     sprite = form.get("sprite")
     if sprite and url_to_local:
         local = url_to_local.get(sprite)
@@ -297,6 +303,8 @@ def _resolve_form_sprite_path(
 
     if fallback_index < len(fallback_paths):
         path = fallback_paths[fallback_index]
+        if not form.get("is_mega") and mega_paths and path in mega_paths:
+            return None, fallback_index
         return path, fallback_index + 1
 
     return None, fallback_index
@@ -438,8 +446,9 @@ def attach_sprite_paths(
     - ``pokemon_listing.json`` entries are keyed on the remote sprite URL (always
       unique, so X/Y Mega Charizard rows stay distinct).
     - ``pokemon.json`` entries use the first non-Mega listing sprite for the base
-      form; alternate forms are matched by exact listing name, sprite suffix
-      (``-mx``, ``-a``, …), then listing-order fallback.
+      form; alternate forms are matched by an explicit ``sprite`` URL, exact
+      listing name, sprite suffix (``-mx``, ``-a``, …), then listing-order
+      fallback. A non-Mega form does not take a Mega listing sprite.
     - ``items.json`` entries are matched by slug.
     """
 
@@ -462,6 +471,7 @@ def attach_sprite_paths(
     exact_names_for_slug: dict[str, dict[str, str]] = {}
     suffix_paths_for_slug: dict[str, dict[str, str]] = {}
     fallback_paths_for_slug: dict[str, list[str]] = {}
+    mega_paths_for_slug: dict[str, set[str]] = {}
     for slug, entries in by_slug.items():
         base_path, exact_by_name, suffix_paths = _build_sprite_paths_for_slug(entries)
         fallback_paths = [
@@ -473,6 +483,11 @@ def attach_sprite_paths(
         exact_names_for_slug[slug] = exact_by_name
         suffix_paths_for_slug[slug] = suffix_paths
         fallback_paths_for_slug[slug] = fallback_paths
+        mega_paths_for_slug[slug] = {
+            entry["sprite_path"]
+            for entry in entries
+            if entry.get("is_mega") and entry.get("sprite_path")
+        }
 
     item_paths_by_slug: dict[str, str] = {
         entry["slug"]: entry["sprite_path"]
@@ -505,6 +520,7 @@ def attach_sprite_paths(
                 fallback_paths = fallback_paths_for_slug.get(slug, [])
                 exact_by_name = exact_names_for_slug.get(slug, {})
                 suffix_paths = suffix_paths_for_slug.get(slug, {})
+                mega_paths = mega_paths_for_slug.get(slug, set())
                 for form in poke.get("forms", []):
                     form_path, fallback_index = _resolve_form_sprite_path(
                         form,
@@ -513,6 +529,7 @@ def attach_sprite_paths(
                         fallback_paths=fallback_paths,
                         fallback_index=fallback_index,
                         url_to_local=url_to_local,
+                        mega_paths=mega_paths,
                     )
                     if form_path:
                         form["sprite_path"] = form_path

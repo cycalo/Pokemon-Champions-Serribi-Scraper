@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-11-30T18:38:07+00:00",
-  "count": 512,
+  "scraped_at": "2026-12-03T18:27:10+00:00",
+  "count": 522,
   "moves": [
     {
       "slug": "accelerock",
@@ -1017,6 +1017,32 @@
       "pokemon_hit_in_battle": "Selected Target"
     },
     {
+      "slug": "conversion",
+      "name": "Conversion",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 20,
+      "effect": "The user becomes the same type as the move at the top of the list of moves it knows.",
+      "url": "https://www.serebii.net/attackdex-champions/conversion.shtml",
+      "speed_priority": 0,
+      "pokemon_hit_in_battle": "Self"
+    },
+    {
+      "slug": "conversion2",
+      "name": "Conversion 2",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 20,
+      "effect": "Changes the user's type so that the type of move last used by the target will either be not very effective or have no effect on the user.",
+      "url": "https://www.serebii.net/attackdex-champions/conversion2.shtml",
+      "speed_priority": 0,
+      "pokemon_hit_in_battle": "Selected Target"
+    },
+    {
       "slug": "copycat",
       "name": "Copycat",
       "type": "normal",
@@ -1182,6 +1208,19 @@
       "pp": 12,
       "effect": "Has a 50% chance of lowering the target's Defense stat by 1 stage.",
       "url": "https://www.serebii.net/attackdex-champions/crushclaw.shtml",
+      "speed_priority": 0,
+      "pokemon_hit_in_battle": "Selected Target"
+    },
+    {
+      "slug": "crushgrip",
+      "name": "Crush Grip",
+      "type": "normal",
+      "category": "physical",
+      "power": 120,
+      "accuracy": 100,
+      "pp": 8,
+      "effect": "The more HP the target has left, the greater this move's power (ranging between 1 and 120).",
+      "url": "https://www.serebii.net/attackdex-champions/crushgrip.shtml",
       "speed_priority": 0,
       "pokemon_hit_in_battle": "Selected Target"
     },
@@ -1355,6 +1394,19 @@
       "pokemon_hit_in_battle": "Selected Target"
     },
     {
+      "slug": "doodle",
+      "name": "Doodle",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": 100,
+      "pp": 12,
+      "effect": "The Abilities of the user and its ally become the same as the target's.",
+      "url": "https://www.serebii.net/attackdex-champions/doodle.shtml",
+      "speed_priority": 0,
+      "pokemon_hit_in_battle": "Target and Self"
+    },
+    {
       "slug": "doublehit",
       "name": "Double Hit",
       "type": "normal",
@@ -1373,7 +1425,7 @@
       "type": "electric",
       "category": "physical",
       "power": 120,
-      "accuracy": null,
+      "accuracy": 100,
       "pp": 8,
       "effect": "The user loses the Electric type. This move fails unless it is used by an Electric type.",
       "url": "https://www.serebii.net/attackdex-champions/doubleshock.shtml",
@@ -1470,6 +1522,19 @@
       "url": "https://www.serebii.net/attackdex-champions/dragondarts.shtml",
       "speed_priority": 0,
       "pokemon_hit_in_battle": "Selected Target"
+    },
+    {
+      "slug": "dragonenergy",
+      "name": "Dragon Energy",
+      "type": "dragon",
+      "category": "special",
+      "power": 150,
+      "accuracy": 100,
+      "pp": 8,
+      "effect": "The less HP the user has left, the lower this move's power (ranging between 1 and 150).",
+      "url": "https://www.serebii.net/attackdex-champions/dragonenergy.shtml",
+      "speed_priority": 0,
+      "pokemon_hit_in_battle": "All opponents"
     },
     {
       "slug": "dragonpulse",
@@ -2322,7 +2387,7 @@
       "type": "ice",
       "category": "special",
       "power": 60,
-      "accuracy": 90,
+      "accuracy": 100,
       "pp": 12,
       "effect": "Always a critical hit.",
       "url": "https://www.serebii.net/attackdex-champions/frostbreath.shtml",
@@ -2581,7 +2646,7 @@
       "name": "Hard Press",
       "type": "steel",
       "category": "physical",
-      "power": null,
+      "power": 100,
       "accuracy": 100,
       "pp": 12,
       "effect": "The more HP the target has left the greater this move's power (ranging between 1 and 100).",
@@ -3396,6 +3461,19 @@
       "pokemon_hit_in_battle": "Selected Target"
     },
     {
+      "slug": "lusterpurge",
+      "name": "Luster Purge",
+      "type": "psychic",
+      "category": "special",
+      "power": 95,
+      "accuracy": 100,
+      "pp": 8,
+      "effect": "Has a 50% chance of lowering the target's Sp. Def stat by 1 stage.",
+      "url": "https://www.serebii.net/attackdex-champions/lusterpurge.shtml",
+      "speed_priority": 0,
+      "pokemon_hit_in_battle": "Selected Target"
+    },
+    {
       "slug": "machpunch",
       "name": "Mach Punch",
       "type": "fighting",
@@ -3433,6 +3511,19 @@
       "url": "https://www.serebii.net/attackdex-champions/magicroom.shtml",
       "speed_priority": 0,
       "pokemon_hit_in_battle": "Field"
+    },
+    {
+      "slug": "magmastorm",
+      "name": "Magma Storm",
+      "type": "fire",
+      "category": "special",
+      "power": 100,
+      "accuracy": 75,
+      "pp": 8,
+      "effect": "Gives the target the Bound status.",
+      "url": "https://www.serebii.net/attackdex-champions/magmastorm.shtml",
+      "speed_priority": 0,
+      "pokemon_hit_in_battle": "Selected Target"
     },
     {
       "slug": "magnetrise",
@@ -3557,7 +3648,7 @@
       "type": "steel",
       "category": "status",
       "power": null,
-      "accuracy": 85,
+      "accuracy": 100,
       "pp": 20,
       "effect": "Lowers the target's Sp. Def stat by 2 stages.",
       "url": "https://www.serebii.net/attackdex-champions/metalsound.shtml",
@@ -3641,6 +3732,19 @@
       "url": "https://www.serebii.net/attackdex-champions/mirrorcoat.shtml",
       "speed_priority": -5,
       "pokemon_hit_in_battle": "Special"
+    },
+    {
+      "slug": "mistball",
+      "name": "Mist Ball",
+      "type": "psychic",
+      "category": "special",
+      "power": 95,
+      "accuracy": 100,
+      "pp": 8,
+      "effect": "Has a 50% chance of lowering the target's Sp. Atk stat by 1 stage.",
+      "url": "https://www.serebii.net/attackdex-champions/mistball.shtml",
+      "speed_priority": 0,
+      "pokemon_hit_in_battle": "Selected Target"
     },
     {
       "slug": "mistyexplosion",
@@ -3886,6 +3990,19 @@
       "pp": 16,
       "effect": "Gives the target the Octolocked and Can't Escape statuses.",
       "url": "https://www.serebii.net/attackdex-champions/octolock.shtml",
+      "speed_priority": 0,
+      "pokemon_hit_in_battle": "Selected Target"
+    },
+    {
+      "slug": "orderup",
+      "name": "Order Up",
+      "type": "dragon",
+      "category": "physical",
+      "power": 80,
+      "accuracy": 100,
+      "pp": 12,
+      "effect": "Boosts the user's Attack, Defense, or Speed stat by 1 stage. Which stat is boosted depends on the form of the Tatsugiri in the user's mouth.",
+      "url": "https://www.serebii.net/attackdex-champions/orderup.shtml",
       "speed_priority": 0,
       "pokemon_hit_in_battle": "Selected Target"
     },
@@ -4675,9 +4792,9 @@
       "type": "rock",
       "category": "physical",
       "power": 75,
-      "accuracy": 90,
+      "accuracy": 95,
       "pp": 12,
-      "effect": "Has a 30% chance of making targets flinch.",
+      "effect": "Has a 20% chance of making targets flinch.",
       "url": "https://www.serebii.net/attackdex-champions/rockslide.shtml",
       "speed_priority": 0,
       "pokemon_hit_in_battle": "All Adjacent Foes"
@@ -4870,7 +4987,7 @@
       "type": "normal",
       "category": "status",
       "power": null,
-      "accuracy": 85,
+      "accuracy": 100,
       "pp": 20,
       "effect": "Lowers the target's Defense stat by 2 stages.",
       "url": "https://www.serebii.net/attackdex-champions/screech.shtml",
@@ -5481,7 +5598,7 @@
       "type": "steel",
       "category": "physical",
       "power": 70,
-      "accuracy": 90,
+      "accuracy": 100,
       "pp": 20,
       "effect": "Has a 10% chance of boosting the user's Defense stat by 1 stage.",
       "url": "https://www.serebii.net/attackdex-champions/steelwing.shtml",
@@ -6005,6 +6122,19 @@
       "pp": 12,
       "effect": "Has a 30% chance of paralyzing the target. This move never misses in rain and can hit a target that has the Sky-High status.",
       "url": "https://www.serebii.net/attackdex-champions/thunder.shtml",
+      "speed_priority": 0,
+      "pokemon_hit_in_battle": "Selected Target"
+    },
+    {
+      "slug": "thundercage",
+      "name": "Thunder Cage",
+      "type": "electric",
+      "category": "special",
+      "power": 80,
+      "accuracy": 90,
+      "pp": 16,
+      "effect": "Gives the target the Bound status.",
+      "url": "https://www.serebii.net/attackdex-champions/thundercage.shtml",
       "speed_priority": 0,
       "pokemon_hit_in_battle": "Selected Target"
     },

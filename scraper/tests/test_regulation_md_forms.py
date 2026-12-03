@@ -160,6 +160,7 @@ def test_battle_bond_greninja_is_separate_from_standard_abilities(
 
     bond = next(form for form in result["forms"] if form["name"] == "Greninja Battle Bond")
     assert bond["is_mega"] is False
+    assert bond["sprite"].endswith("/658.png")
     assert [ability["name"] for ability in bond["abilities"]] == ["Battle Bond"]
     assert "once per battle" in bond["abilities"][0]["description"]
     assert bond["stats"]["base"]["hp"] == result["stats"]["base"]["hp"]
@@ -349,4 +350,17 @@ def test_form_sprite_url_wins_when_mega_names_share_one_suffix():
         },
     )
     assert path == "images/pokemon/978-md.png"
+    assert index == 0
+
+
+def test_non_mega_form_does_not_take_the_mega_sprite():
+    path, index = _resolve_form_sprite_path(
+        {"name": "Greninja Battle Bond", "is_mega": False},
+        exact_by_name={"mega greninja": "images/pokemon/658-m.png"},
+        suffix_paths={"m": "images/pokemon/658-m.png"},
+        fallback_paths=["images/pokemon/658-m.png"],
+        fallback_index=0,
+        mega_paths={"images/pokemon/658-m.png"},
+    )
+    assert path is None
     assert index == 0

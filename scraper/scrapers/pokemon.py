@@ -2078,6 +2078,10 @@ def _apply_standard_special_ability_form(
         "weight": result.get("weight"),
         "is_mega": False,
     }
+    dex = result.get("national_dex")
+    if isinstance(dex, int):
+        # Same artwork as the standard recruit. Serebii does not ship a separate file.
+        entry["sprite"] = f"https://www.serebii.net/pokemonhome/pokemon/small/{dex:03d}.png"
     insert_at = next((index for index, form in enumerate(forms) if form.get("is_mega")), len(forms))
     forms.insert(insert_at, entry)
 
