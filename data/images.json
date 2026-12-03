@@ -14,8 +14,8 @@
       "with_local_path": 3
     },
     "items": {
-      "total": 209,
-      "with_local_path": 209
+      "total": 213,
+      "with_local_path": 213
     }
   },
   "pokemon": [
@@ -4006,6 +4006,13 @@
       "status": "skipped"
     },
     {
+      "slug": "heatranite",
+      "name": "Heatranite",
+      "source_url": "https://www.serebii.net/itemdex/sprites/heatranite.png",
+      "sprite_path": "images/items/heatranite.png",
+      "status": "downloaded"
+    },
+    {
       "slug": "heracronite",
       "name": "Heracronite",
       "source_url": "https://www.serebii.net/itemdex/sprites/heracronite.png",
@@ -4067,6 +4074,20 @@
       "source_url": "https://www.serebii.net/itemdex/sprites/sv/king'srock.png",
       "sprite_path": "images/items/king-s-rock.png",
       "status": "skipped"
+    },
+    {
+      "slug": "latiasite",
+      "name": "Latiasite",
+      "source_url": "https://www.serebii.net/itemdex/sprites/latiasite.png",
+      "sprite_path": "images/items/latiasite.png",
+      "status": "downloaded"
+    },
+    {
+      "slug": "latiosite",
+      "name": "Latiosite",
+      "source_url": "https://www.serebii.net/itemdex/sprites/latiosite.png",
+      "sprite_path": "images/items/latiosite.png",
+      "status": "downloaded"
     },
     {
       "slug": "leek",
@@ -4683,6 +4704,13 @@
       "source_url": "https://www.serebii.net/itemdex/sprites/sv/tangaberry.png",
       "sprite_path": "images/items/tanga-berry.png",
       "status": "skipped"
+    },
+    {
+      "slug": "tatsugirinite",
+      "name": "Tatsugirinite",
+      "source_url": "https://www.serebii.net/itemdex/sprites/tatsugirinite.png",
+      "sprite_path": "images/items/tatsugirinite.png",
+      "status": "downloaded"
     },
     {
       "slug": "teammate-ticket",

@@ -1,6 +1,6 @@
 {
   "scraped_at": "2026-12-03T18:32:04+00:00",
-  "count": 209,
+  "count": 213,
   "categories": [
     "Berries",
     "Hold Items",
@@ -47,9 +47,9 @@
     {
       "slug": "adrenaline-orb",
       "name": "Adrenaline Orb",
-      "category": "Miscellaneous Items",
+      "category": "Hold Items",
       "effect": "Boosts the holder's Speed stat by 1 stage when the holder is on the receiving end of Intimidate. Disappears for the duration of the battle after a single use.",
-      "location": "Shop ??? VP",
+      "location": "Shop 700 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/sv/adrenalineorb.png",
       "sprite_path": "images/items/adrenaline-orb.png"
     },
@@ -121,7 +121,7 @@
       "name": "Assault Vest",
       "category": "Hold Items",
       "effect": "When held by a Pokémon, it increases the Sp. Defense stat by 50% but requires the Pokémon to only use damaging attacks.",
-      "location": "Shop ??? VP",
+      "location": "Shop 1000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/sv/assaultvest.png",
       "sprite_path": "images/items/assault-vest.png"
     },
@@ -355,7 +355,7 @@
       "name": "Choice Band",
       "category": "Hold Items",
       "effect": "When this item is being held, the user's Attack is increased by 50%, but the Pokémon is limited to using the first attack it uses until it is withdrawn from battle.",
-      "location": "Shop ??? VP",
+      "location": "Shop 1000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/sv/choiceband.png",
       "sprite_path": "images/items/choice-band.png"
     },
@@ -373,7 +373,7 @@
       "name": "Choice Specs",
       "category": "Hold Items",
       "effect": "When this item is being held, the user's Special Attack is increased by 50%, but the Pokémon is limited to using the first attack it uses until it is withdrawn from battle.",
-      "location": "Shop ??? VP",
+      "location": "Shop 1000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/sv/choicespecs.png",
       "sprite_path": "images/items/choice-specs.png"
     },
@@ -634,7 +634,7 @@
       "name": "Flame Orb",
       "category": "Hold Items",
       "effect": "When this item is held by a Pokémon, at the end of every turn, if the holder is not Burned it becomes Burned.",
-      "location": "Shop ??? VP",
+      "location": "Shop 700 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/sv/flameorb.png",
       "sprite_path": "images/items/flame-orb.png"
     },
@@ -864,6 +864,15 @@
       "sprite_path": "images/items/heat-rock.png"
     },
     {
+      "slug": "heatranite",
+      "name": "Heatranite",
+      "category": "Mega Stone",
+      "effect": "A held item that allows Heatran to Mega Evolve.",
+      "location": "Shop 2000 VP",
+      "sprite": "https://www.serebii.net/itemdex/sprites/heatranite.png",
+      "sprite_path": "images/items/heatranite.png"
+    },
+    {
       "slug": "heracronite",
       "name": "Heracronite",
       "category": "Mega Stone",
@@ -943,6 +952,24 @@
       "location": "Beginning",
       "sprite": "https://www.serebii.net/itemdex/sprites/sv/king'srock.png",
       "sprite_path": "images/items/king-s-rock.png"
+    },
+    {
+      "slug": "latiasite",
+      "name": "Latiasite",
+      "category": "Mega Stone",
+      "effect": "A held item that allows Latias to Mega Evolve.",
+      "location": "Shop 2000 VP",
+      "sprite": "https://www.serebii.net/itemdex/sprites/latiasite.png",
+      "sprite_path": "images/items/latiasite.png"
+    },
+    {
+      "slug": "latiosite",
+      "name": "Latiosite",
+      "category": "Mega Stone",
+      "effect": "A held item that allows Latios to Mega Evolve.",
+      "location": "Shop 2000 VP",
+      "sprite": "https://www.serebii.net/itemdex/sprites/latiosite.png",
+      "sprite_path": "images/items/latiosite.png"
     },
     {
       "slug": "leek",
@@ -1156,7 +1183,7 @@
       "name": "Mirror Herb",
       "category": "Hold Items",
       "effect": "This item will make the holder's stats raise the same as the opponent one time.In Picnics, if a Pokémon is holding this item and has a spare moves slot, and is in the Picnic with a Pokémon that knows one of the Pokémon's Egg Moves, it will learn that Egg Move even if the other Pokémon is not part of its Egg Group",
-      "location": "Shop ??? VP",
+      "location": "Shop 700 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/sv/mirrorherb.png",
       "sprite_path": "images/items/mirror-herb.png"
     },
@@ -1737,6 +1764,15 @@
       "sprite_path": "images/items/tanga-berry.png"
     },
     {
+      "slug": "tatsugirinite",
+      "name": "Tatsugirinite",
+      "category": "Mega Stone",
+      "effect": "A held item that allows Tatsugiri to Mega Evolve.",
+      "location": "Shop 2000 VP",
+      "sprite": "https://www.serebii.net/itemdex/sprites/tatsugirinite.png",
+      "sprite_path": "images/items/tatsugirinite.png"
+    },
+    {
       "slug": "teammate-ticket",
       "name": "Teammate Ticket",
       "category": "Miscellaneous Items",
@@ -1768,7 +1804,7 @@
       "name": "Toxic Orb",
       "category": "Hold Items",
       "effect": "When this item is held by a Pokémon, at the end of every turn, if the holder is not Poisoned, it becomes badly Poisoned.",
-      "location": "Shop ??? VP",
+      "location": "Shop 700 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/sv/toxicorb.png",
       "sprite_path": "images/items/toxic-orb.png"
     },
@@ -1840,7 +1876,7 @@
       "name": "Weakness Policy",
       "category": "Hold Items",
       "effect": "When held by a Pokémon, it raises the Pokémon's Attack and Sp. Attack stats by two stages whenever it is hit by a move that is Super Effective",
-      "location": "Shop ??? VP",
+      "location": "Shop 1000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/sv/weaknesspolicy.png",
       "sprite_path": "images/items/weakness-policy.png"
     },

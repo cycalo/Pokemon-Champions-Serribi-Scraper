@@ -126,6 +126,74 @@ def _parse_item_detail(soup: BeautifulSoup) -> tuple[Optional[str], Optional[str
     return sprite, effect
 
 
+# In-game shop prices from the Regulation M-D New Arrivals shelf. Serebii still
+# prints "Shop ??? VP" for these, and it does not list the four new Mega Stones.
+_INGAME_SHOP_VP = {
+    "adrenaline-orb": 700,
+    "assault-vest": 1000,
+    "choice-band": 1000,
+    "choice-specs": 1000,
+    "flame-orb": 700,
+    "mirror-herb": 700,
+    "toxic-orb": 700,
+    "weakness-policy": 1000,
+    "latiasite": 2000,
+    "latiosite": 2000,
+    "heatranite": 2000,
+    "tatsugirinite": 2000,
+}
+
+_MISSING_MEGA_STONES = (
+    ("latiasite", "Latiasite", "Latias"),
+    ("latiosite", "Latiosite", "Latios"),
+    ("heatranite", "Heatranite", "Heatran"),
+    ("tatsugirinite", "Tatsugirinite", "Tatsugiri"),
+)
+
+
+def _shop_location(vp: int) -> str:
+    return f"Shop {vp} VP"
+
+
+def apply_ingame_shop_facts(items: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Fill shop prices the Champions items page leaves blank, and add missing stones.
+
+    Prices were read from the in-game New Arrivals shop. A location that already
+    names a real VP cost is left alone. Adrenaline Orb is a hold item in that
+    shop; Serebii files it under Miscellaneous Items.
+    """
+    by_slug = {item.get("slug"): item for item in items}
+    for slug, vp in _INGAME_SHOP_VP.items():
+        item = by_slug.get(slug)
+        if item is None:
+            continue
+        location = item.get("location") or ""
+        if "???" in location:
+            item["location"] = _shop_location(vp)
+        if slug == "adrenaline-orb":
+            item["category"] = "Hold Items"
+
+    for slug, name, species in _MISSING_MEGA_STONES:
+        existing = by_slug.get(slug)
+        if existing is not None:
+            if "???" in (existing.get("location") or ""):
+                existing["location"] = _shop_location(_INGAME_SHOP_VP[slug])
+            continue
+        entry = {
+            "slug": slug,
+            "name": name,
+            "category": "Mega Stone",
+            "effect": f"A held item that allows {species} to Mega Evolve.",
+            "location": _shop_location(_INGAME_SHOP_VP[slug]),
+            "sprite": absolute_url(f"/itemdex/sprites/{slug}.png"),
+        }
+        items.append(entry)
+        by_slug[slug] = entry
+
+    items.sort(key=lambda item: (item.get("name") or "").lower())
+    return items
+
+
 def scrape_items(
     url: str = ITEMS_URL,
     *,
@@ -255,6 +323,8 @@ def scrape_items(
 
     for item in flat_items:
         item.pop("page_url", None)
+
+    apply_ingame_shop_facts(flat_items)
 
     if missing_sprite or missing_effect or failed:
         print(
