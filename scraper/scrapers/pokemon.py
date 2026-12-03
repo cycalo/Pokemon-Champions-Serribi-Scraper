@@ -1,6 +1,7 @@
 """Scrape the Pokemon Champions pokedex listing plus each Pokémon's detail page."""
 from __future__ import annotations
 
+import copy
 import re
 from typing import Any, Optional
 from urllib.parse import urljoin
@@ -299,7 +300,8 @@ def _description_after_ability_link(anchor: Tag) -> Optional[str]:
             break
         if isinstance(sibling, Tag) and sibling.name == "b" and sibling.find_parent("a") is None:
             heading = " ".join(sibling.get_text(" ", strip=True).split())
-            if _ABILITY_SECTION_HEADING.search(heading):
+            # "Special" / "Standard" are section labels on Greninja, not description text.
+            if _ABILITY_SECTION_HEADING.search(heading) or heading.lower() in {"standard", "special"}:
                 break
         if isinstance(sibling, Tag) and sibling.find("a", href=re.compile(r"abilitydex")):
             break
@@ -309,6 +311,8 @@ def _description_after_ability_link(anchor: Tag) -> Optional[str]:
             parts.append(str(sibling))
     text = " ".join(" ".join(parts).split())
     text = re.sub(r"^:\s*", "", text).strip()
+    # Serebii leaves a stray colon before the next ability block ("50%. :").
+    text = re.sub(r"\s+:\s*$", "", text).strip()
     return text or None
 
 
@@ -1177,7 +1181,8 @@ def _classify_dextable(table: Tag) -> str:
     text = table.get_text(" ", strip=True).lower()
     if text.startswith("abilities"):
         return "abilities"
-    if text.startswith("weakness"):
+    # Base forms use "Weakness". Mega sections use "Damage Taken" for the same chart.
+    if text.startswith("weakness") or text.startswith("damage taken"):
         return "weakness"
 
     # Form caption table (single cell with form name).
@@ -1898,6 +1903,301 @@ def _normalize_squawkabilly_detail(result: dict[str, Any]) -> None:
     result["forms"] = form_entries
 
 
+def _alternate_form_labels(soup: BeautifulSoup) -> list[str]:
+    """Bold labels in the first Alternate Forms card (``Greninja Battle Bond``)."""
+    for table in soup.find_all("table", class_="dextable"):
+        if _classify_dextable(table) != "alternate_forms":
+            continue
+        inner = table.find("table")
+        if inner is None:
+            return []
+        labels: list[str] = []
+        for bold in inner.find_all("b"):
+            label = clean_text(bold)
+            if label:
+                labels.append(label)
+        return labels
+    return []
+
+
+def _parse_alternate_form_cards(soup: BeautifulSoup) -> list[dict[str, Any]]:
+    """Column cards from an Alternate Forms table: name, sprite file, short note."""
+    for table in soup.find_all("table", class_="dextable"):
+        if _classify_dextable(table) != "alternate_forms":
+            continue
+        inner = table.find("table")
+        if inner is None:
+            return []
+        names: list[str] = []
+        sprites: list[str] = []
+        notes: list[str] = []
+        for tr in inner.find_all("tr", recursive=False):
+            cells = tr.find_all(["td", "th"], recursive=False)
+            if not cells:
+                continue
+            has_bold = any(cell.find("b") for cell in cells)
+            has_img = any(cell.find("img") for cell in cells)
+            if has_bold and not has_img:
+                names = [clean_text(cell) for cell in cells]
+            elif has_img:
+                row_sprites: list[str] = []
+                for cell in cells:
+                    img = cell.find("img")
+                    row_sprites.append((img.get("src") or "") if img else "")
+                sprites = row_sprites
+            else:
+                texts = [clean_text(cell) for cell in cells]
+                if any(texts):
+                    notes = texts
+        cards: list[dict[str, Any]] = []
+        for index, name in enumerate(names):
+            if not name:
+                continue
+            src = sprites[index] if index < len(sprites) else ""
+            filename = src.rsplit("/", 1)[-1] if src else ""
+            note = notes[index] if index < len(notes) else None
+            cards.append(
+                {
+                    "name": name,
+                    "sprite_file": filename,
+                    "form_note": note or None,
+                }
+            )
+        return cards
+    return []
+
+
+def _small_home_sprite(filename: str) -> Optional[str]:
+    if not filename or not re.search(r"\d.*\.png$", filename):
+        return None
+    return f"https://www.serebii.net/pokemonhome/pokemon/small/{filename}"
+
+
+def _mega_picture_stems(soup: BeautifulSoup) -> list[str]:
+    """Sprite stem (``978-md``) from each Mega caption's non-shiny picture."""
+    stems: list[str] = []
+    for table in soup.find_all("table", class_="dextable"):
+        title = _is_form_caption(table)
+        if not title or not title.lower().startswith("mega "):
+            continue
+        for img in table.find_all("img"):
+            src = img.get("src") or ""
+            if "/shiny/" in src.lower():
+                continue
+            match = re.search(r"/((?:\d{3,4})(?:-[a-z0-9]+)?)\.png$", src)
+            if match:
+                stems.append(match.group(1))
+                break
+    return stems
+
+
+def _special_form_name(
+    soup: BeautifulSoup,
+    species_name: Optional[str],
+    special_abilities: list[dict[str, Any]],
+) -> str:
+    ability_names = [ability.get("name") or "" for ability in special_abilities]
+    species = (species_name or "").strip().lower()
+    labels = _alternate_form_labels(soup)
+    for label in labels:
+        low = label.lower()
+        if low == species:
+            continue
+        if any(name.lower() in low for name in ability_names if name):
+            return label
+    for label in labels:
+        if label.lower() != species:
+            return label
+    return next((name for name in ability_names if name), "Special")
+
+
+def _apply_standard_special_ability_form(
+    result: dict[str, Any],
+    abilities_table: Optional[Tag],
+    soup: BeautifulSoup,
+) -> None:
+    """Split ``(Standard)`` and ``(Special)`` abilities into the base and a form.
+
+    Greninja's page lists Torrent and Protean for the standard recruit and
+    Battle Bond for the special recruit. They share stats and a learnset.
+    The special recruit is not a Mega Evolution.
+    """
+    if abilities_table is None:
+        return
+    rows = abilities_table.find_all("tr", recursive=False)
+    if not rows:
+        return
+    header_cells = rows[0].find_all(["td", "th"], recursive=False)
+    if not header_cells:
+        return
+    link_count, saw_header, groups = _header_ability_owner_groups(header_cells[0])
+    if not saw_header:
+        return
+    labels = {label.lower() for _, _, label in groups}
+    if "standard" not in labels or "special" not in labels:
+        return
+    abilities = result.get("abilities") or []
+    if link_count != len(abilities):
+        return
+
+    owner_by_index: dict[int, str] = {}
+    for start, end, label in groups:
+        for index in range(start, end):
+            owner_by_index[index] = label.lower()
+
+    standard: list[dict[str, Any]] = []
+    special: list[dict[str, Any]] = []
+    for index, ability in enumerate(abilities):
+        if owner_by_index.get(index) == "special":
+            special.append(ability)
+        else:
+            standard.append(ability)
+    if not standard or not special:
+        return
+
+    result["abilities"] = standard
+    form_name = _special_form_name(soup, result.get("name"), special)
+    forms = result.setdefault("forms", [])
+    existing = next(
+        (form for form in forms if (form.get("name") or "").lower() == form_name.lower()),
+        None,
+    )
+    if existing is not None:
+        existing["abilities"] = special
+        existing["is_mega"] = False
+        return
+
+    entry = {
+        "name": form_name,
+        "types": list(result.get("types") or []),
+        "abilities": special,
+        "stats": copy.deepcopy(result.get("stats")),
+        "type_effectiveness": copy.deepcopy(result.get("type_effectiveness")),
+        "classification": result.get("classification"),
+        "height": result.get("height"),
+        "weight": result.get("weight"),
+        "is_mega": False,
+    }
+    insert_at = next((index for index, form in enumerate(forms) if form.get("is_mega")), len(forms))
+    forms.insert(insert_at, entry)
+
+
+_TATSUGIRI_MEGA_SUFFIX = {
+    "m": "Curly Form",
+    "md": "Droopy Form",
+    "ms": "Stretchy Form",
+}
+
+
+def _normalize_tatsugiri_detail(soup: BeautifulSoup, result: dict[str, Any]) -> None:
+    """Give Curly, Droopy, and Stretchy distinct records, including their Megas.
+
+    Serebii prints one species page. The three base forms share stats, abilities,
+    and moves. The difference is the sprite and which stat Order Up raises.
+    Each Mega has its own sprite (``978-m``, ``978-md``, ``978-ms``) but the
+    caption text is the same ``Mega Tatsugiri``.
+    """
+    cards = _parse_alternate_form_cards(soup)
+    curly = next((card for card in cards if card["name"].lower() == "curly form"), None)
+    if curly is not None:
+        result["form_name"] = curly["name"]
+        if curly.get("form_note"):
+            result["form_note"] = curly["form_note"]
+
+    forms = result.setdefault("forms", [])
+    existing_names = {(form.get("name") or "").lower() for form in forms}
+    inserts: list[dict[str, Any]] = []
+    for card in cards:
+        name = card["name"]
+        if name.lower() in {"curly form", "tatsugiri"} or name.lower() in existing_names:
+            continue
+        if name.lower().startswith("mega "):
+            continue
+        inserts.append(
+            {
+                "name": name,
+                "types": list(result.get("types") or []),
+                "abilities": list(result.get("abilities") or []),
+                "stats": copy.deepcopy(result.get("stats")),
+                "type_effectiveness": copy.deepcopy(result.get("type_effectiveness")),
+                "classification": result.get("classification"),
+                "height": result.get("height"),
+                "weight": result.get("weight"),
+                "is_mega": False,
+                "form_note": card.get("form_note"),
+                "sprite": _small_home_sprite(card.get("sprite_file") or ""),
+            }
+        )
+
+    megas = [form for form in forms if form.get("is_mega")]
+    stems = _mega_picture_stems(soup)
+    if megas and len(megas) == len(stems):
+        for form, stem in zip(megas, stems):
+            suffix = stem.split("-", 1)[1] if "-" in stem else ""
+            label = _TATSUGIRI_MEGA_SUFFIX.get(suffix)
+            if label:
+                form["name"] = f"Mega Tatsugiri ({label})"
+            sprite = _small_home_sprite(f"{stem}.png")
+            if sprite:
+                form["sprite"] = sprite
+
+    if inserts:
+        insert_at = next((index for index, form in enumerate(forms) if form.get("is_mega")), len(forms))
+        for offset, entry in enumerate(inserts):
+            forms.insert(insert_at + offset, entry)
+
+
+_TATSUGIRI_LISTING_FORM = {
+    "978.png": ("Tatsugiri", "Curly Form", False),
+    "978-d.png": ("Tatsugiri", "Droopy Form", False),
+    "978-s.png": ("Tatsugiri", "Stretchy Form", False),
+    "978-m.png": ("Mega Tatsugiri", "Curly Form", True),
+    "978-md.png": ("Mega Tatsugiri", "Droopy Form", True),
+    "978-ms.png": ("Mega Tatsugiri", "Stretchy Form", True),
+}
+
+
+def _sync_tatsugiri_listing(listing: list[dict[str, Any]], detail: dict[str, Any]) -> None:
+    """Label each Tatsugiri listing row and add the base forms missing from the index.
+
+    The Champions index has one Tatsugiri row (Curly) and three Mega rows.
+    Droopy and Stretchy are separate recruits in Regulation M-D. ``name`` stays
+    ``Tatsugiri`` so existing lookups keep working. ``form_name`` tells them apart.
+    """
+    base = next(
+        (entry for entry in listing if entry.get("slug") == "tatsugiri" and not entry.get("is_mega")),
+        None,
+    )
+    present: set[str] = set()
+    for entry in listing:
+        if entry.get("slug") != "tatsugiri":
+            continue
+        filename = (entry.get("sprite") or "").rsplit("/", 1)[-1]
+        present.add(filename)
+        info = _TATSUGIRI_LISTING_FORM.get(filename)
+        if info:
+            entry["form_name"] = info[1]
+
+    if base is None or not base.get("sprite"):
+        return
+    prefix = base["sprite"].rsplit("/", 1)[0]
+    for filename, (name, form_name, is_mega) in _TATSUGIRI_LISTING_FORM.items():
+        if filename in present or is_mega:
+            continue
+        listing.append(
+            {
+                "national_dex": base.get("national_dex"),
+                "name": name,
+                "slug": "tatsugiri",
+                "page_url": detail.get("page_url") or base.get("page_url"),
+                "types": list(detail.get("types") or base.get("types") or []),
+                "sprite": f"{prefix}/{filename}",
+                "is_mega": False,
+                "form_name": form_name,
+            }
+        )
+
+
 def scrape_pokemon_details(slug: str, page_url: str) -> Optional[dict[str, Any]]:
     """Scrape a single Pokémon page: base info + every form + full learnset."""
     html = fetch_html(page_url)
@@ -1998,6 +2298,9 @@ def scrape_pokemon_details(slug: str, page_url: str) -> Optional[dict[str, Any]]
         if _classify_dextable(table) == "abilities":
             abilities_table = table
     _split_default_and_alternate_abilities(result, abilities_table)
+    _apply_standard_special_ability_form(result, abilities_table, soup)
+    if slug == "tatsugiri":
+        _normalize_tatsugiri_detail(soup, result)
 
     return result
 
@@ -2050,6 +2353,11 @@ def scrape_pokemon(*, sleep_between: float = 1.5, limit: Optional[int] = None) -
             polite_sleep(sleep_between)
 
     pokedex.sort(key=lambda p: (p.get("national_dex") or 9999, p.get("slug") or ""))
+
+    for mon in pokedex:
+        if mon.get("slug") == "tatsugiri":
+            _sync_tatsugiri_listing(listing, mon)
+            break
 
     return {
         "pokedex": pokedex,

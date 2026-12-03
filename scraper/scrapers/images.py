@@ -276,8 +276,15 @@ def _resolve_form_sprite_path(
     suffix_paths: dict[str, str],
     fallback_paths: list[str],
     fallback_index: int,
+    url_to_local: Optional[dict[str, str]] = None,
 ) -> tuple[Optional[str], int]:
     """Pick the best sprite path for one ``forms[]`` entry."""
+    sprite = form.get("sprite")
+    if sprite and url_to_local:
+        local = url_to_local.get(sprite)
+        if local:
+            return local, fallback_index
+
     form_name = (form.get("name") or "").strip()
     if form_name:
         exact = exact_by_name.get(form_name.lower())
@@ -505,6 +512,7 @@ def attach_sprite_paths(
                         suffix_paths=suffix_paths,
                         fallback_paths=fallback_paths,
                         fallback_index=fallback_index,
+                        url_to_local=url_to_local,
                     )
                     if form_path:
                         form["sprite_path"] = form_path
