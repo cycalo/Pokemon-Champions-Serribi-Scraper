@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-11-30T18:44:52+00:00",
-  "count": 200,
+  "scraped_at": "2026-12-03T18:32:04+00:00",
+  "count": 213,
   "categories": [
     "Berries",
     "Hold Items",
@@ -21,7 +21,7 @@
       "slug": "abomasite",
       "name": "Abomasite",
       "category": "Mega Stone",
-      "effect": "An Abomasnow holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Abomasnow to Mega Evolve.",
       "location": "Mega Evolution Tutorial",
       "sprite": "https://www.serebii.net/itemdex/sprites/abomasite.png",
       "sprite_path": "images/items/abomasite.png"
@@ -30,7 +30,7 @@
       "slug": "absolite",
       "name": "Absolite",
       "category": "Mega Stone",
-      "effect": "An Absol holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Absol to Mega Evolve into Mega Absol.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/absolite.png",
       "sprite_path": "images/items/absolite.png"
@@ -39,16 +39,25 @@
       "slug": "absolite-z",
       "name": "Absolite Z",
       "category": "Mega Stone",
-      "effect": "An Absol holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Absol to Mega Evolve into Mega Absol Z.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/za/absolitez.png",
       "sprite_path": "images/items/absolite-z.png"
     },
     {
+      "slug": "adrenaline-orb",
+      "name": "Adrenaline Orb",
+      "category": "Hold Items",
+      "effect": "Boosts the holder's Speed stat by 1 stage when the holder is on the receiving end of Intimidate. Disappears for the duration of the battle after a single use.",
+      "location": "Shop 700 VP",
+      "sprite": "https://www.serebii.net/itemdex/sprites/sv/adrenalineorb.png",
+      "sprite_path": "images/items/adrenaline-orb.png"
+    },
+    {
       "slug": "aerodactylite",
       "name": "Aerodactylite",
       "category": "Mega Stone",
-      "effect": "An Aerodactyl holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Aerodactyl to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/aerodactylite.png",
       "sprite_path": "images/items/aerodactylite.png"
@@ -57,7 +66,7 @@
       "slug": "aggronite",
       "name": "Aggronite",
       "category": "Mega Stone",
-      "effect": "An Aggron holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Aggron to Mega Evolve.",
       "location": "Mega Evolution Tutorial",
       "sprite": "https://www.serebii.net/itemdex/sprites/aggronite.png",
       "sprite_path": "images/items/aggronite.png"
@@ -75,7 +84,7 @@
       "slug": "alakazite",
       "name": "Alakazite",
       "category": "Mega Stone",
-      "effect": "An Alakazam holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Alakazam to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/alakazite.png",
       "sprite_path": "images/items/alakazite.png"
@@ -84,7 +93,7 @@
       "slug": "altarianite",
       "name": "Altarianite",
       "category": "Mega Stone",
-      "effect": "An Altaria holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Altaria to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/altarianite.png",
       "sprite_path": "images/items/altarianite.png"
@@ -93,7 +102,7 @@
       "slug": "ampharosite",
       "name": "Ampharosite",
       "category": "Mega Stone",
-      "effect": "An Ampharos holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Ampharos to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/ampharosite.png",
       "sprite_path": "images/items/ampharosite.png"
@@ -102,16 +111,25 @@
       "slug": "aspear-berry",
       "name": "Aspear Berry",
       "category": "Berries",
-      "effect": "If a Pokémon holds one of these Berries, it will be able to thaw itself after being frozen.",
+      "effect": "Cures being frozen. Disappears for the duration of the battle after a single use.",
       "location": "Shop 400 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/sv/aspearberry.png",
       "sprite_path": "images/items/aspear-berry.png"
     },
     {
+      "slug": "assault-vest",
+      "name": "Assault Vest",
+      "category": "Hold Items",
+      "effect": "When held by a Pokémon, it increases the Sp. Defense stat by 50% but requires the Pokémon to only use damaging attacks.",
+      "location": "Shop 1000 VP",
+      "sprite": "https://www.serebii.net/itemdex/sprites/sv/assaultvest.png",
+      "sprite_path": "images/items/assault-vest.png"
+    },
+    {
       "slug": "audinite",
       "name": "Audinite",
       "category": "Mega Stone",
-      "effect": "An Audino holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Audino to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/audinite.png",
       "sprite_path": "images/items/audinite.png"
@@ -120,7 +138,7 @@
       "slug": "babiri-berry",
       "name": "Babiri Berry",
       "category": "Berries",
-      "effect": "If a Pokémon holding this Berry is hit with a supereffective Steel-type move, the power of that move will be weakened.",
+      "effect": "Halves the damage taken when the holder is hit with a supereffective Steel-type move. Disappears for the duration of the battle after a single use.",
       "location": "Shop 400 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/sv/babiriberry.png",
       "sprite_path": "images/items/babiri-berry.png"
@@ -129,7 +147,7 @@
       "slug": "banettite",
       "name": "Banettite",
       "category": "Mega Stone",
-      "effect": "A Banette holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Banette to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/banettite.png",
       "sprite_path": "images/items/banettite.png"
@@ -138,7 +156,7 @@
       "slug": "barbaracite",
       "name": "Barbaracite",
       "category": "Mega Stone",
-      "effect": "A Barbaracle holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Barbaracle to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/za/barbaracite.png",
       "sprite_path": "images/items/barbaracite.png"
@@ -147,7 +165,7 @@
       "slug": "baxcalibrite",
       "name": "Baxcalibrite",
       "category": "Mega Stone",
-      "effect": "A Baxcalibur holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Baxcalibur to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/za/baxcalibrite.png",
       "sprite_path": "images/items/baxcalibrite.png"
@@ -156,7 +174,7 @@
       "slug": "beedrillite",
       "name": "Beedrillite",
       "category": "Mega Stone",
-      "effect": "A Beedrill holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Beedrill to Mega Evolve.",
       "location": "Mega Evolution Tutorial",
       "sprite": "https://www.serebii.net/itemdex/sprites/beedrillite.png",
       "sprite_path": "images/items/beedrillite.png"
@@ -201,7 +219,7 @@
       "slug": "blastoisinite",
       "name": "Blastoisinite",
       "category": "Mega Stone",
-      "effect": "A Blastoise holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Blastoise to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/blastoisinite.png",
       "sprite_path": "images/items/blastoisinite.png"
@@ -210,7 +228,7 @@
       "slug": "blazikenite",
       "name": "Blazikenite",
       "category": "Mega Stone",
-      "effect": "A Blaziken holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Blaziken to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/blazikenite.png",
       "sprite_path": "images/items/blazikenite.png"
@@ -237,7 +255,7 @@
       "slug": "cameruptite",
       "name": "Cameruptite",
       "category": "Mega Stone",
-      "effect": "A Camerupt holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Camerupt to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/cameruptite.png",
       "sprite_path": "images/items/cameruptite.png"
@@ -246,7 +264,7 @@
       "slug": "chandelurite",
       "name": "Chandelurite",
       "category": "Mega Stone",
-      "effect": "A Chandelure holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Chandelure to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/za/chandelurite.png",
       "sprite_path": "images/items/chandelurite.png"
@@ -264,7 +282,7 @@
       "slug": "charizardite-x",
       "name": "Charizardite X",
       "category": "Mega Stone",
-      "effect": "A Charizard holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Charizard to Mega Evolve into Mega Charizard X.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/charizardite-x.png",
       "sprite_path": "images/items/charizardite-x.png"
@@ -273,7 +291,7 @@
       "slug": "charizardite-y",
       "name": "Charizardite Y",
       "category": "Mega Stone",
-      "effect": "A Charizard holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Charizard to Mega Evolve into Mega Charizard Y.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/charizardite-y.png",
       "sprite_path": "images/items/charizardite-y.png"
@@ -282,7 +300,7 @@
       "slug": "charti-berry",
       "name": "Charti Berry",
       "category": "Berries",
-      "effect": "If a Pokémon holding this Berry is hit with a supereffective Rock-type move, the power of that move will be weakened.",
+      "effect": "Halves the damage taken when the holder is hit with a supereffective Rock-type move. Disappears for the duration of the battle after a single use.",
       "location": "Shop 400 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/sv/chartiberry.png",
       "sprite_path": "images/items/charti-berry.png"
@@ -291,7 +309,7 @@
       "slug": "cheri-berry",
       "name": "Cheri Berry",
       "category": "Berries",
-      "effect": "If a Pokémon holds one of these Berries, it will be able to free itself from paralysis.",
+      "effect": "Cures being paralyzed. Disappears for the duration of the battle after a single use.",
       "location": "Shop 400 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/sv/cheriberry.png",
       "sprite_path": "images/items/cheri-berry.png"
@@ -300,7 +318,7 @@
       "slug": "chesnaughtite",
       "name": "Chesnaughtite",
       "category": "Mega Stone",
-      "effect": "A Chesnaught holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Chesnaught to Mega Evolve.",
       "location": "Deposit a Chesnaught from Pokémon Legends: Z-A Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/za/chesnaughtite.png",
       "sprite_path": "images/items/chesnaughtite.png"
@@ -309,7 +327,7 @@
       "slug": "chesto-berry",
       "name": "Chesto Berry",
       "category": "Berries",
-      "effect": "If a Pokémon holds one of these Berries, it will be able to shake off its drowsiness.",
+      "effect": "Cures being asleep. Disappears for the duration of the battle after a single use.",
       "location": "Shop 400 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/sv/chestoberry.png",
       "sprite_path": "images/items/chesto-berry.png"
@@ -318,7 +336,7 @@
       "slug": "chilan-berry",
       "name": "Chilan Berry",
       "category": "Berries",
-      "effect": "If a Pokémon holding this Berry is hit with a Normal-type move, the power of that move will be weakened.",
+      "effect": "Halves the damage taken when the holder is hit with a Normal-type move. Disappears for the duration of the battle after a single use.",
       "location": "Shop 400 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/sv/chilanberry.png",
       "sprite_path": "images/items/chilan-berry.png"
@@ -327,10 +345,19 @@
       "slug": "chimechite",
       "name": "Chimechite",
       "category": "Mega Stone",
-      "effect": "A Chimecho holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Chimecho to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/za/chimechite.png",
       "sprite_path": "images/items/chimechite.png"
+    },
+    {
+      "slug": "choice-band",
+      "name": "Choice Band",
+      "category": "Hold Items",
+      "effect": "When this item is being held, the user's Attack is increased by 50%, but the Pokémon is limited to using the first attack it uses until it is withdrawn from battle.",
+      "location": "Shop 1000 VP",
+      "sprite": "https://www.serebii.net/itemdex/sprites/sv/choiceband.png",
+      "sprite_path": "images/items/choice-band.png"
     },
     {
       "slug": "choice-scarf",
@@ -342,10 +369,19 @@
       "sprite_path": "images/items/choice-scarf.png"
     },
     {
+      "slug": "choice-specs",
+      "name": "Choice Specs",
+      "category": "Hold Items",
+      "effect": "When this item is being held, the user's Special Attack is increased by 50%, but the Pokémon is limited to using the first attack it uses until it is withdrawn from battle.",
+      "location": "Shop 1000 VP",
+      "sprite": "https://www.serebii.net/itemdex/sprites/sv/choicespecs.png",
+      "sprite_path": "images/items/choice-specs.png"
+    },
+    {
       "slug": "chople-berry",
       "name": "Chople Berry",
       "category": "Berries",
-      "effect": "If a Pokémon holding this Berry is hit with a supereffective Fighting-type move, the power of that move will be weakened.",
+      "effect": "Halves the damage taken when the holder is hit with a supereffective Fighting-type move. Disappears for the duration of the battle after a single use.",
       "location": "Shop 400 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/sv/chopleberry.png",
       "sprite_path": "images/items/chople-berry.png"
@@ -354,7 +390,7 @@
       "slug": "clefablite",
       "name": "Clefablite",
       "category": "Mega Stone",
-      "effect": "A Clefable holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Clefable to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/za/clefablite.png",
       "sprite_path": "images/items/clefablite.png"
@@ -363,7 +399,7 @@
       "slug": "coba-berry",
       "name": "Coba Berry",
       "category": "Berries",
-      "effect": "If a Pokémon holding this Berry is hit with a supereffective Flying-type move, the power of that move will be weakened.",
+      "effect": "Halves the damage taken when the holder is hit with a supereffective Flying-type move. Disappears for the duration of the battle after a single use.",
       "location": "Shop 400 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/sv/cobaberry.png",
       "sprite_path": "images/items/coba-berry.png"
@@ -372,7 +408,7 @@
       "slug": "colbur-berry",
       "name": "Colbur Berry",
       "category": "Berries",
-      "effect": "If a Pokémon holding this Berry is hit with a supereffective Dark-type move, the power of that move will be weakened.",
+      "effect": "Halves the damage taken when the holder is hit with a supereffective Dark-type move. Disappears for the duration of the battle after a single use.",
       "location": "Shop 400 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/sv/colburberry.png",
       "sprite_path": "images/items/colbur-berry.png"
@@ -381,7 +417,7 @@
       "slug": "crabominite",
       "name": "Crabominite",
       "category": "Mega Stone",
-      "effect": "A Crabominable holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Crabominable to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/za/crabominite.png",
       "sprite_path": "images/items/crabominite.png"
@@ -408,7 +444,7 @@
       "slug": "delphoxite",
       "name": "Delphoxite",
       "category": "Mega Stone",
-      "effect": "A Delphox holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Delphox to Mega Evolve.",
       "location": "Deposit a Delphox from Pokémon Legends: Z-A Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/za/delphoxite.png",
       "sprite_path": "images/items/delphoxite.png"
@@ -426,7 +462,7 @@
       "slug": "dragalgite",
       "name": "Dragalgite",
       "category": "Mega Stone",
-      "effect": "A Dragalge holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Dragalge to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/za/dragalgite.png",
       "sprite_path": "images/items/dragalgite.png"
@@ -453,7 +489,7 @@
       "slug": "dragoninite",
       "name": "Dragoninite",
       "category": "Mega Stone",
-      "effect": "A Dragonite holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Dragonite to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/za/dragoninite.png",
       "sprite_path": "images/items/dragoninite.png"
@@ -462,7 +498,7 @@
       "slug": "drampanite",
       "name": "Drampanite",
       "category": "Mega Stone",
-      "effect": "A Drampa holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Drampa to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/za/drampanite.png",
       "sprite_path": "images/items/drampanite.png"
@@ -480,7 +516,7 @@
       "slug": "eelektrossite",
       "name": "Eelektrossite",
       "category": "Mega Stone",
-      "effect": "An Eelektross holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Eelektross to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/za/eelektrossite.png",
       "sprite_path": "images/items/eelektrossite.png"
@@ -516,7 +552,7 @@
       "slug": "emboarite",
       "name": "Emboarite",
       "category": "Mega Stone",
-      "effect": "An Emboar holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Emboar to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/za/emboarite.png",
       "sprite_path": "images/items/emboarite.png"
@@ -525,7 +561,7 @@
       "slug": "excadrite",
       "name": "Excadrite",
       "category": "Mega Stone",
-      "effect": "An Excadrill holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Excadrill to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/za/excadrite.png",
       "sprite_path": "images/items/excadrite.png"
@@ -561,7 +597,7 @@
       "slug": "falinksite",
       "name": "Falinksite",
       "category": "Mega Stone",
-      "effect": "A Falinks holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Falinks to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/za/falinksite.png",
       "sprite_path": "images/items/falinksite.png"
@@ -570,7 +606,7 @@
       "slug": "feraligite",
       "name": "Feraligite",
       "category": "Mega Stone",
-      "effect": "A Feraligatr holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Feraligatr to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/za/feraligite.png",
       "sprite_path": "images/items/feraligite.png"
@@ -594,10 +630,19 @@
       "sprite_path": "images/items/fire-type-affinity-ticket.png"
     },
     {
+      "slug": "flame-orb",
+      "name": "Flame Orb",
+      "category": "Hold Items",
+      "effect": "When this item is held by a Pokémon, at the end of every turn, if the holder is not Burned it becomes Burned.",
+      "location": "Shop 700 VP",
+      "sprite": "https://www.serebii.net/itemdex/sprites/sv/flameorb.png",
+      "sprite_path": "images/items/flame-orb.png"
+    },
+    {
       "slug": "floettite",
       "name": "Floettite",
       "category": "Mega Stone",
-      "effect": "A special Floette holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Eternal Flower Floette to Mega Evolve.",
       "location": "Deposit a Floette Eternal Flower from Pokémon Legends: Z-A",
       "sprite": "https://www.serebii.net/itemdex/sprites/za/floettite.png",
       "sprite_path": "images/items/floettite.png"
@@ -633,7 +678,7 @@
       "slug": "froslassite",
       "name": "Froslassite",
       "category": "Mega Stone",
-      "effect": "A Froslass holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Froslass to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/za/froslassite.png",
       "sprite_path": "images/items/froslassite.png"
@@ -642,7 +687,7 @@
       "slug": "galladite",
       "name": "Galladite",
       "category": "Mega Stone",
-      "effect": "A Gallade holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Gallade to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/galladite.png",
       "sprite_path": "images/items/galladite.png"
@@ -651,7 +696,7 @@
       "slug": "garchompite",
       "name": "Garchompite",
       "category": "Mega Stone",
-      "effect": "A Garchomp holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Garchomp to Mega Evolve into Mega Garchomp.",
       "location": "Mega Evolution Tutorial",
       "sprite": "https://www.serebii.net/itemdex/sprites/garchompite.png",
       "sprite_path": "images/items/garchompite.png"
@@ -660,7 +705,7 @@
       "slug": "garchompite-z",
       "name": "Garchompite Z",
       "category": "Mega Stone",
-      "effect": "A Garchomp holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Garchomp to Mega Evolve into Mega Garchomp Z.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/za/garchompitez.png",
       "sprite_path": "images/items/garchompite-z.png"
@@ -669,7 +714,7 @@
       "slug": "gardevoirite",
       "name": "Gardevoirite",
       "category": "Mega Stone",
-      "effect": "A Gardevoir holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Gardevoir to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/gardevoirite.png",
       "sprite_path": "images/items/gardevoirite.png"
@@ -678,7 +723,7 @@
       "slug": "gengarite",
       "name": "Gengarite",
       "category": "Mega Stone",
-      "effect": "A Gengar holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Gengar to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/gengarite.png",
       "sprite_path": "images/items/gengarite.png"
@@ -696,7 +741,7 @@
       "slug": "glalitite",
       "name": "Glalitite",
       "category": "Mega Stone",
-      "effect": "A Glalie holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Glalie to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/glalitite.png",
       "sprite_path": "images/items/glalitite.png"
@@ -705,7 +750,7 @@
       "slug": "glimmoranite",
       "name": "Glimmoranite",
       "category": "Mega Stone",
-      "effect": "A Glimmora holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Glimmora to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/za/glimmoranite.png",
       "sprite_path": "images/items/glimmoranite.png"
@@ -714,7 +759,7 @@
       "slug": "golisopite",
       "name": "Golisopite",
       "category": "Mega Stone",
-      "effect": "A Golisopod holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Golisopod to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/za/golisopite.png",
       "sprite_path": "images/items/golisopite.png"
@@ -723,7 +768,7 @@
       "slug": "golurkite",
       "name": "Golurkite",
       "category": "Mega Stone",
-      "effect": "A Golurk holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Golurk to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/za/golurkite.png",
       "sprite_path": "images/items/golurkite.png"
@@ -750,7 +795,7 @@
       "slug": "greninjite",
       "name": "Greninjite",
       "category": "Mega Stone",
-      "effect": "A Greninja holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Greninja to Mega Evolve.",
       "location": "Deposit a Greninja from Pokémon Legends: Z-A Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/za/greninjite.png",
       "sprite_path": "images/items/greninjite.png"
@@ -768,7 +813,7 @@
       "slug": "gyaradosite",
       "name": "Gyaradosite",
       "category": "Mega Stone",
-      "effect": "A Gyarados holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Gyarados to Mega Evolve.",
       "location": "Mega Evolution Tutorial",
       "sprite": "https://www.serebii.net/itemdex/sprites/gyaradosite.png",
       "sprite_path": "images/items/gyaradosite.png"
@@ -777,7 +822,7 @@
       "slug": "haban-berry",
       "name": "Haban Berry",
       "category": "Berries",
-      "effect": "If a Pokémon holding this Berry is hit with a supereffective Dragon-type move, the power of that move will be weakened.",
+      "effect": "Halves the damage taken when the holder is hit with a supereffective Dragon-type move. Disappears for the duration of the battle after a single use.",
       "location": "Shop 400 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/sv/habanberry.png",
       "sprite_path": "images/items/haban-berry.png"
@@ -795,7 +840,7 @@
       "slug": "hawluchanite",
       "name": "Hawluchanite",
       "category": "Mega Stone",
-      "effect": "A Hawlucha holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Hawlucha to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/za/hawluchanite.png",
       "sprite_path": "images/items/hawluchanite.png"
@@ -819,10 +864,19 @@
       "sprite_path": "images/items/heat-rock.png"
     },
     {
+      "slug": "heatranite",
+      "name": "Heatranite",
+      "category": "Mega Stone",
+      "effect": "A held item that allows Heatran to Mega Evolve.",
+      "location": "Shop 2000 VP",
+      "sprite": "https://www.serebii.net/itemdex/sprites/heatranite.png",
+      "sprite_path": "images/items/heatranite.png"
+    },
+    {
       "slug": "heracronite",
       "name": "Heracronite",
       "category": "Mega Stone",
-      "effect": "A Heracross holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Heracross to Mega Evolve.",
       "location": "Mega Evolution Tutorial",
       "sprite": "https://www.serebii.net/itemdex/sprites/heracronite.png",
       "sprite_path": "images/items/heracronite.png"
@@ -831,7 +885,7 @@
       "slug": "houndoominite",
       "name": "Houndoominite",
       "category": "Mega Stone",
-      "effect": "A Houndoom holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Houndoom to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/houndoominite.png",
       "sprite_path": "images/items/houndoominite.png"
@@ -867,7 +921,7 @@
       "slug": "kangaskhanite",
       "name": "Kangaskhanite",
       "category": "Mega Stone",
-      "effect": "A Kangaskhan holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Kangaskhan to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/kangaskhanite.png",
       "sprite_path": "images/items/kangaskhanite.png"
@@ -876,7 +930,7 @@
       "slug": "kasib-berry",
       "name": "Kasib Berry",
       "category": "Berries",
-      "effect": "If a Pokémon holding this Berry is hit with a supereffective Ghost-type move, the power of that move will be weakened.",
+      "effect": "Halves the damage taken when the holder is hit with a supereffective Ghost-type move. Disappears for the duration of the battle after a single use.",
       "location": "Shop 400 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/sv/kasibberry.png",
       "sprite_path": "images/items/kasib-berry.png"
@@ -885,7 +939,7 @@
       "slug": "kebia-berry",
       "name": "Kebia Berry",
       "category": "Berries",
-      "effect": "If a Pokémon holding this Berry is hit with a supereffective Poison-type move, the power of that move will be weakened.",
+      "effect": "Halves the damage taken when the holder is hit with a supereffective Poison-type move. Disappears for the duration of the battle after a single use.",
       "location": "Shop 400 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/sv/kebiaberry.png",
       "sprite_path": "images/items/kebia-berry.png"
@@ -898,6 +952,24 @@
       "location": "Beginning",
       "sprite": "https://www.serebii.net/itemdex/sprites/sv/king'srock.png",
       "sprite_path": "images/items/king-s-rock.png"
+    },
+    {
+      "slug": "latiasite",
+      "name": "Latiasite",
+      "category": "Mega Stone",
+      "effect": "A held item that allows Latias to Mega Evolve.",
+      "location": "Shop 2000 VP",
+      "sprite": "https://www.serebii.net/itemdex/sprites/latiasite.png",
+      "sprite_path": "images/items/latiasite.png"
+    },
+    {
+      "slug": "latiosite",
+      "name": "Latiosite",
+      "category": "Mega Stone",
+      "effect": "A held item that allows Latios to Mega Evolve.",
+      "location": "Shop 2000 VP",
+      "sprite": "https://www.serebii.net/itemdex/sprites/latiosite.png",
+      "sprite_path": "images/items/latiosite.png"
     },
     {
       "slug": "leek",
@@ -921,7 +993,7 @@
       "slug": "leppa-berry",
       "name": "Leppa Berry",
       "category": "Berries",
-      "effect": "If a Pokémon holds one of these Berries, it will be able to restore 10 PP to a move.",
+      "effect": "Restores 10 PP to a move when its PP is fully depleted. Disappears for the duration of the battle after a single use.",
       "location": "Shop 400 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/sv/leppaberry.png",
       "sprite_path": "images/items/leppa-berry.png"
@@ -957,7 +1029,7 @@
       "slug": "lopunnite",
       "name": "Lopunnite",
       "category": "Mega Stone",
-      "effect": "A Lopunny holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Lopunny to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/lopunnite.png",
       "sprite_path": "images/items/lopunnite.png"
@@ -966,7 +1038,7 @@
       "slug": "lucarionite",
       "name": "Lucarionite",
       "category": "Mega Stone",
-      "effect": "A Lucario holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Lucario to Mega Evolve into Mega Lucario.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/lucarionite.png",
       "sprite_path": "images/items/lucarionite.png"
@@ -975,7 +1047,7 @@
       "slug": "lucarionite-z",
       "name": "Lucarionite Z",
       "category": "Mega Stone",
-      "effect": "A Lucario holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Lucario to Mega Evolve into Mega Lucario Z.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/za/lucarionitez.png",
       "sprite_path": "images/items/lucarionite-z.png"
@@ -984,7 +1056,7 @@
       "slug": "lum-berry",
       "name": "Lum Berry",
       "category": "Berries",
-      "effect": "If a Pokémon holds one of these Berries, it will be able to cure itself of any status condition it may have.",
+      "effect": "Cures any status condition or confusion. Disappears for the duration of the battle after a single use.",
       "location": "Beginning",
       "sprite": "https://www.serebii.net/itemdex/sprites/sv/lumberry.png",
       "sprite_path": "images/items/lum-berry.png"
@@ -1011,7 +1083,7 @@
       "slug": "malamarite",
       "name": "Malamarite",
       "category": "Mega Stone",
-      "effect": "A Malamar holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Malamar to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/za/malamarite.png",
       "sprite_path": "images/items/malamarite.png"
@@ -1020,7 +1092,7 @@
       "slug": "manectite",
       "name": "Manectite",
       "category": "Mega Stone",
-      "effect": "A Manectric holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Manectric to Mega Evolve.",
       "location": "Mega Evolution Tutorial",
       "sprite": "https://www.serebii.net/itemdex/sprites/manectite.png",
       "sprite_path": "images/items/manectite.png"
@@ -1029,7 +1101,7 @@
       "slug": "mawilite",
       "name": "Mawilite",
       "category": "Mega Stone",
-      "effect": "A Mawile holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Mawile to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/mawilite.png",
       "sprite_path": "images/items/mawilite.png"
@@ -1038,7 +1110,7 @@
       "slug": "medichamite",
       "name": "Medichamite",
       "category": "Mega Stone",
-      "effect": "A Medicham holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Medicham to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/medichamite.png",
       "sprite_path": "images/items/medichamite.png"
@@ -1047,7 +1119,7 @@
       "slug": "meganiumite",
       "name": "Meganiumite",
       "category": "Mega Stone",
-      "effect": "A Meganium holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Meganium to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/za/meganiumite.png",
       "sprite_path": "images/items/meganiumite.png"
@@ -1065,7 +1137,7 @@
       "slug": "meowsticite",
       "name": "Meowsticite",
       "category": "Mega Stone",
-      "effect": "A Meowstic holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Meowstic to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/za/meowsticite.png",
       "sprite_path": "images/items/meowsticite.png"
@@ -1074,7 +1146,7 @@
       "slug": "metagrossite",
       "name": "Metagrossite",
       "category": "Mega Stone",
-      "effect": "A Metagross holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Metagross to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/metagrossite.png",
       "sprite_path": "images/items/metagrossite.png"
@@ -1105,6 +1177,15 @@
       "location": "Shop 700 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/sv/miracleseed.png",
       "sprite_path": "images/items/miracle-seed.png"
+    },
+    {
+      "slug": "mirror-herb",
+      "name": "Mirror Herb",
+      "category": "Hold Items",
+      "effect": "This item will make the holder's stats raise the same as the opponent one time.In Picnics, if a Pokémon is holding this item and has a spare moves slot, and is in the Picnic with a Pokémon that knows one of the Pokémon's Egg Moves, it will learn that Egg Move even if the other Pokémon is not part of its Egg Group",
+      "location": "Shop 700 VP",
+      "sprite": "https://www.serebii.net/itemdex/sprites/sv/mirrorherb.png",
+      "sprite_path": "images/items/mirror-herb.png"
     },
     {
       "slug": "misty-seed",
@@ -1182,7 +1263,7 @@
       "slug": "occa-berry",
       "name": "Occa Berry",
       "category": "Berries",
-      "effect": "If a Pokémon holding this Berry is hit with a supereffective Fire-type move, the power of that move will be weakened.",
+      "effect": "Halves the damage taken when the holder is hit with a supereffective Fire-type move. Disappears for the duration of the battle after a single use.",
       "location": "Shop 400 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/sv/occaberry.png",
       "sprite_path": "images/items/occa-berry.png"
@@ -1191,7 +1272,7 @@
       "slug": "oran-berry",
       "name": "Oran Berry",
       "category": "Berries",
-      "effect": "If a Pokémon holds one of these Berries, it will be able to restore 10 HP to itself.",
+      "effect": "Restores 10 HP to the holder when its HP drops to 1/2 or less of its max. Disappears for the duration of the battle after a single use.",
       "location": "Shop 400 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/sv/oranberry.png",
       "sprite_path": "images/items/oran-berry.png"
@@ -1200,7 +1281,7 @@
       "slug": "passho-berry",
       "name": "Passho Berry",
       "category": "Berries",
-      "effect": "If a Pokémon holding this Berry is hit with a supereffective Water-type move, the power of that move will be weakened.",
+      "effect": "Halves the damage taken when the holder is hit with a supereffective Water-type move. Disappears for the duration of the battle after a single use.",
       "location": "Shop 400 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/sv/passhoberry.png",
       "sprite_path": "images/items/passho-berry.png"
@@ -1209,7 +1290,7 @@
       "slug": "payapa-berry",
       "name": "Payapa Berry",
       "category": "Berries",
-      "effect": "If a Pokémon holding this Berry is hit with a supereffective Psychic-type move, the power of that move will be weakened.",
+      "effect": "Halves the damage taken when the holder is hit with a supereffective Psychic-type move. Disappears for the duration of the battle after a single use.",
       "location": "Shop 400 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/sv/payapaberry.png",
       "sprite_path": "images/items/payapa-berry.png"
@@ -1218,7 +1299,7 @@
       "slug": "pecha-berry",
       "name": "Pecha Berry",
       "category": "Berries",
-      "effect": "If a Pokémon holds one of these Berries, it will be able to lift the effects of being poisoned from itself.",
+      "effect": "Cures being poisoned or badly poisoned. Disappears for the duration of the battle after a single use.",
       "location": "Shop 400 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/sv/pechaberry.png",
       "sprite_path": "images/items/pecha-berry.png"
@@ -1227,7 +1308,7 @@
       "slug": "persim-berry",
       "name": "Persim Berry",
       "category": "Berries",
-      "effect": "If a Pokémon holds one of these Berries, it will be able to cure itself of confusion.",
+      "effect": "Cures being confused. Disappears for the duration of the battle after a single use.",
       "location": "Shop 400 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/sv/persimberry.png",
       "sprite_path": "images/items/persim-berry.png"
@@ -1236,7 +1317,7 @@
       "slug": "pidgeotite",
       "name": "Pidgeotite",
       "category": "Mega Stone",
-      "effect": "A Pidgeot holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Pidgeot to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/pidgeotite.png",
       "sprite_path": "images/items/pidgeotite.png"
@@ -1245,7 +1326,7 @@
       "slug": "pinsirite",
       "name": "Pinsirite",
       "category": "Mega Stone",
-      "effect": "A Pinsir holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Pinsir to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/pinsirite.png",
       "sprite_path": "images/items/pinsirite.png"
@@ -1308,7 +1389,7 @@
       "slug": "pyroarite",
       "name": "Pyroarite",
       "category": "Mega Stone",
-      "effect": "A Pyroar holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Pyroar to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/za/pyroarite.png",
       "sprite_path": "images/items/pyroarite.png"
@@ -1344,7 +1425,7 @@
       "slug": "raichunite-x",
       "name": "Raichunite X",
       "category": "Mega Stone",
-      "effect": "A Raichu holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Raichu to Mega Evolve into Mega Raichu X. It has no effect on Alolan Raichu.",
       "location": "Special Gift",
       "sprite": "https://www.serebii.net/itemdex/sprites/za/raichunitex.png",
       "sprite_path": "images/items/raichunite-x.png"
@@ -1353,7 +1434,7 @@
       "slug": "raichunite-y",
       "name": "Raichunite Y",
       "category": "Mega Stone",
-      "effect": "A Raichu holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Raichu to Mega Evolve into Mega Raichu Y. It has no effect on Alolan Raichu.",
       "location": "Special Gift",
       "sprite": "https://www.serebii.net/itemdex/sprites/za/raichunitey.png",
       "sprite_path": "images/items/raichunite-y.png"
@@ -1371,7 +1452,7 @@
       "slug": "rawst-berry",
       "name": "Rawst Berry",
       "category": "Berries",
-      "effect": "If a Pokémon holds one of these Berries, it will be able to cure itself of a burn.",
+      "effect": "Cures being burned. Disappears for the duration of the battle after a single use.",
       "location": "Shop 400 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/sv/rawstberry.png",
       "sprite_path": "images/items/rawst-berry.png"
@@ -1398,7 +1479,7 @@
       "slug": "rindo-berry",
       "name": "Rindo Berry",
       "category": "Berries",
-      "effect": "If a Pokémon holding this Berry is hit with a supereffective Grass-type move, the power of that move will be weakened.",
+      "effect": "Halves the damage taken when the holder is hit with a supereffective Grass-type move. Disappears for the duration of the battle after a single use.",
       "location": "Shop 400 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/sv/rindoberry.png",
       "sprite_path": "images/items/rindo-berry.png"
@@ -1425,7 +1506,7 @@
       "slug": "roseli-berry",
       "name": "Roseli Berry",
       "category": "Berries",
-      "effect": "If a Pokémon holding this Berry is hit with a supereffective Fairy-type move, the power of that move will be weakened.",
+      "effect": "Halves the damage taken when the holder is hit with a supereffective Fairy-type move. Disappears for the duration of the battle after a single use.",
       "location": "Shop 400 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/sv/roseliberry.png",
       "sprite_path": "images/items/roseli-berry.png"
@@ -1434,7 +1515,7 @@
       "slug": "sablenite",
       "name": "Sablenite",
       "category": "Mega Stone",
-      "effect": "A Sableye holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Sableye to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/sablenite.png",
       "sprite_path": "images/items/sablenite.png"
@@ -1443,7 +1524,7 @@
       "slug": "salamencite",
       "name": "Salamencite",
       "category": "Mega Stone",
-      "effect": "A Salamence holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Salamence to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/salamencite.png",
       "sprite_path": "images/items/salamencite.png"
@@ -1452,7 +1533,7 @@
       "slug": "sceptilite",
       "name": "Sceptilite",
       "category": "Mega Stone",
-      "effect": "A Sceptile holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Sceptile to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/sceptilite.png",
       "sprite_path": "images/items/sceptilite.png"
@@ -1461,7 +1542,7 @@
       "slug": "scizorite",
       "name": "Scizorite",
       "category": "Mega Stone",
-      "effect": "A Scizor holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Scizor to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/scizorite.png",
       "sprite_path": "images/items/scizorite.png"
@@ -1470,7 +1551,7 @@
       "slug": "scolipite",
       "name": "Scolipite",
       "category": "Mega Stone",
-      "effect": "A Scolipede holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Scolipede to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/za/scolipite.png",
       "sprite_path": "images/items/scolipite.png"
@@ -1488,7 +1569,7 @@
       "slug": "scovillainite",
       "name": "Scovillainite",
       "category": "Mega Stone",
-      "effect": "A Scovillain holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Scovillain to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/za/scovillainite.png",
       "sprite_path": "images/items/scovillainite.png"
@@ -1497,7 +1578,7 @@
       "slug": "scraftinite",
       "name": "Scraftinite",
       "category": "Mega Stone",
-      "effect": "A Scrafty holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Scrafty to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/za/scraftinite.png",
       "sprite_path": "images/items/scraftinite.png"
@@ -1515,7 +1596,7 @@
       "slug": "sharpedonite",
       "name": "Sharpedonite",
       "category": "Mega Stone",
-      "effect": "A Sharpedo holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Sharpedo to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/sharpedonite.png",
       "sprite_path": "images/items/sharpedonite.png"
@@ -1542,7 +1623,7 @@
       "slug": "shuca-berry",
       "name": "Shuca Berry",
       "category": "Berries",
-      "effect": "If a Pokémon holding this Berry is hit with a supereffective Ground-type move, the power of that move will be weakened.",
+      "effect": "Halves the damage taken when the holder is hit with a supereffective Ground-type move. Disappears for the duration of the battle after a single use.",
       "location": "Shop 400 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/sv/shucaberry.png",
       "sprite_path": "images/items/shuca-berry.png"
@@ -1569,7 +1650,7 @@
       "slug": "sitrus-berry",
       "name": "Sitrus Berry",
       "category": "Berries",
-      "effect": "If a Pokémon holds one of these Berries, it will be able to restore a small amount of HP to itself.",
+      "effect": "Restores 1/4 of the holder's max HP when the holder's HP drops to 1/2 or less of its max. Disappears for the duration of the battle after a single use.",
       "location": "Beginning",
       "sprite": "https://www.serebii.net/itemdex/sprites/sv/sitrusberry.png",
       "sprite_path": "images/items/sitrus-berry.png"
@@ -1578,7 +1659,7 @@
       "slug": "skarmorite",
       "name": "Skarmorite",
       "category": "Mega Stone",
-      "effect": "A Skarmory holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Skarmory to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/za/skarmorite.png",
       "sprite_path": "images/items/skarmorite.png"
@@ -1587,7 +1668,7 @@
       "slug": "slowbronite",
       "name": "Slowbronite",
       "category": "Mega Stone",
-      "effect": "A Slowbro holding this stone will be able to Mega Evolve during battle. It won't work for a Galarian Slowbro, however.",
+      "effect": "A held item that allows Slowbro to Mega Evolve. It has no effect on Galarian Slowbro.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/slowbronite.png",
       "sprite_path": "images/items/slowbronite.png"
@@ -1611,6 +1692,15 @@
       "sprite_path": "images/items/soft-sand.png"
     },
     {
+      "slug": "special-pokemon-guaranteed-ticket",
+      "name": "Special Pokemon Guaranteed Ticket",
+      "category": "Miscellaneous Items",
+      "effect": "A ticket that will let you meet special Pokémon in the next lineup.",
+      "location": "-",
+      "sprite": "https://www.serebii.net/itemdex/sprites/specialpokemonguaranteedticket.png",
+      "sprite_path": "images/items/special-pokemon-guaranteed-ticket.png"
+    },
+    {
       "slug": "spell-tag",
       "name": "Spell Tag",
       "category": "Hold Items",
@@ -1623,7 +1713,7 @@
       "slug": "staraptite",
       "name": "Staraptite",
       "category": "Mega Stone",
-      "effect": "A Staraptor holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Staraptor to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/za/staraptite.png",
       "sprite_path": "images/items/staraptite.png"
@@ -1632,7 +1722,7 @@
       "slug": "starminite",
       "name": "Starminite",
       "category": "Mega Stone",
-      "effect": "A Starmie holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Starmie to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/za/starminite.png",
       "sprite_path": "images/items/starminite.png"
@@ -1650,7 +1740,7 @@
       "slug": "steelixite",
       "name": "Steelixite",
       "category": "Mega Stone",
-      "effect": "A Steelix holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Steelix to Mega Evolve.",
       "location": "Mega Evolution Tutorial",
       "sprite": "https://www.serebii.net/itemdex/sprites/steelixite.png",
       "sprite_path": "images/items/steelixite.png"
@@ -1659,7 +1749,7 @@
       "slug": "swampertite",
       "name": "Swampertite",
       "category": "Mega Stone",
-      "effect": "A Swampert holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Swampert to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/swampertite.png",
       "sprite_path": "images/items/swampertite.png"
@@ -1668,10 +1758,19 @@
       "slug": "tanga-berry",
       "name": "Tanga Berry",
       "category": "Berries",
-      "effect": "If a Pokémon holding this Berry is hit with a supereffective Bug-type move, the power of that move will be weakened.",
+      "effect": "Halves the damage taken when the holder is hit with a supereffective Bug-type move. Disappears for the duration of the battle after a single use.",
       "location": "Shop 400 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/sv/tangaberry.png",
       "sprite_path": "images/items/tanga-berry.png"
+    },
+    {
+      "slug": "tatsugirinite",
+      "name": "Tatsugirinite",
+      "category": "Mega Stone",
+      "effect": "A held item that allows Tatsugiri to Mega Evolve.",
+      "location": "Shop 2000 VP",
+      "sprite": "https://www.serebii.net/itemdex/sprites/tatsugirinite.png",
+      "sprite_path": "images/items/tatsugirinite.png"
     },
     {
       "slug": "teammate-ticket",
@@ -1701,6 +1800,15 @@
       "sprite_path": "images/items/timer-ball-guaranteed-ticket.png"
     },
     {
+      "slug": "toxic-orb",
+      "name": "Toxic Orb",
+      "category": "Hold Items",
+      "effect": "When this item is held by a Pokémon, at the end of every turn, if the holder is not Poisoned, it becomes badly Poisoned.",
+      "location": "Shop 700 VP",
+      "sprite": "https://www.serebii.net/itemdex/sprites/sv/toxicorb.png",
+      "sprite_path": "images/items/toxic-orb.png"
+    },
+    {
       "slug": "training-ticket",
       "name": "Training Ticket",
       "category": "Miscellaneous Items",
@@ -1722,7 +1830,7 @@
       "slug": "tyranitarite",
       "name": "Tyranitarite",
       "category": "Mega Stone",
-      "effect": "A Tyranitar holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Tyranitar to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/tyranitarite.png",
       "sprite_path": "images/items/tyranitarite.png"
@@ -1731,7 +1839,7 @@
       "slug": "venusaurite",
       "name": "Venusaurite",
       "category": "Mega Stone",
-      "effect": "A Venusaur holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Venusaur to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/venusaurite.png",
       "sprite_path": "images/items/venusaurite.png"
@@ -1740,7 +1848,7 @@
       "slug": "victreebelite",
       "name": "Victreebelite",
       "category": "Mega Stone",
-      "effect": "A Victreebel holding this stone will be able to Mega Evolve during battle.",
+      "effect": "A held item that allows Victreebel to Mega Evolve.",
       "location": "Shop 2000 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/za/victreebelite.png",
       "sprite_path": "images/items/victreebelite.png"
@@ -1749,7 +1857,7 @@
       "slug": "wacan-berry",
       "name": "Wacan Berry",
       "category": "Berries",
-      "effect": "If a Pokémon holding this Berry is hit with a supereffective Electric-type move, the power of that move will be weakened.",
+      "effect": "Halves the damage taken when the holder is hit with a supereffective Electric-type move. Disappears for the duration of the battle after a single use.",
       "location": "Shop 400 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/sv/wacanberry.png",
       "sprite_path": "images/items/wacan-berry.png"
@@ -1762,6 +1870,15 @@
       "location": "Achievements",
       "sprite": "https://www.serebii.net/itemdex/sprites/water-typeaffinityticket.png",
       "sprite_path": "images/items/water-type-affinity-ticket.png"
+    },
+    {
+      "slug": "weakness-policy",
+      "name": "Weakness Policy",
+      "category": "Hold Items",
+      "effect": "When held by a Pokémon, it raises the Pokémon's Attack and Sp. Attack stats by two stages whenever it is hit by a move that is Super Effective",
+      "location": "Shop 1000 VP",
+      "sprite": "https://www.serebii.net/itemdex/sprites/sv/weaknesspolicy.png",
+      "sprite_path": "images/items/weakness-policy.png"
     },
     {
       "slug": "white-herb",
@@ -1794,7 +1911,7 @@
       "slug": "yache-berry",
       "name": "Yache Berry",
       "category": "Berries",
-      "effect": "If a Pokémon holding this Berry is hit with a supereffective Ice-type move, the power of that move will be weakened.",
+      "effect": "Halves the damage taken when the holder is hit with a supereffective Ice-type move. Disappears for the duration of the battle after a single use.",
       "location": "Shop 400 VP",
       "sprite": "https://www.serebii.net/itemdex/sprites/sv/yacheberry.png",
       "sprite_path": "images/items/yache-berry.png"

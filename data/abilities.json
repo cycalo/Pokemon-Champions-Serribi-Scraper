@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-11-30T18:44:52+00:00",
+  "scraped_at": "2026-12-03T18:32:04+00:00",
   "new_abilities": [
     {
       "slug": "piercingdrill",
@@ -49,6 +49,13 @@
       "effect": "Reduces the amount of damage received by moves that make physical contact by 50%",
       "new_in_champions": true,
       "url": "https://www.serebii.net/abilitydex/auraguard.shtml"
+    },
+    {
+      "slug": "specialorder",
+      "name": "Special Order",
+      "effect": "When the Pokémon enters a battle, its Sp. Atk stat is boosted by 1 stage.",
+      "new_in_champions": true,
+      "url": "https://www.serebii.net/abilitydex/specialorder.shtml"
     }
   ],
   "mega_abilities": [
@@ -677,7 +684,13 @@
         "dragon",
         "water"
       ],
-      "abilities": []
+      "abilities": [
+        {
+          "slug": "specialorder",
+          "name": "Special Order",
+          "url": "https://www.serebii.net/abilitydex/specialorder.shtml"
+        }
+      ]
     },
     {
       "national_dex": 978,
@@ -687,7 +700,13 @@
         "dragon",
         "water"
       ],
-      "abilities": []
+      "abilities": [
+        {
+          "slug": "specialorder",
+          "name": "Special Order",
+          "url": "https://www.serebii.net/abilitydex/specialorder.shtml"
+        }
+      ]
     },
     {
       "national_dex": 978,
@@ -697,7 +716,13 @@
         "dragon",
         "water"
       ],
-      "abilities": []
+      "abilities": [
+        {
+          "slug": "specialorder",
+          "name": "Special Order",
+          "url": "https://www.serebii.net/abilitydex/specialorder.shtml"
+        }
+      ]
     },
     {
       "national_dex": 998,

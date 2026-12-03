@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-11-30T18:52:52+00:00",
-  "count": 333,
+  "scraped_at": "2026-12-03T18:38:04+00:00",
+  "count": 357,
   "entries": [
     {
       "national_dex": 3,
@@ -1421,6 +1421,31 @@
       "sprite_path": "images/pokemon/324.png"
     },
     {
+      "national_dex": 326,
+      "name": "Grumpig",
+      "slug": "grumpig",
+      "page_url": "https://www.serebii.net/pokedex-champions/grumpig/",
+      "types": [
+        "psychic"
+      ],
+      "sprite": "https://www.serebii.net/pokemonhome/pokemon/small/326.png",
+      "is_mega": false,
+      "sprite_path": "images/pokemon/326.png"
+    },
+    {
+      "national_dex": 330,
+      "name": "Flygon",
+      "slug": "flygon",
+      "page_url": "https://www.serebii.net/pokedex-champions/flygon/",
+      "types": [
+        "ground",
+        "dragon"
+      ],
+      "sprite": "https://www.serebii.net/pokemonhome/pokemon/small/330.png",
+      "is_mega": false,
+      "sprite_path": "images/pokemon/330.png"
+    },
+    {
       "national_dex": 334,
       "name": "Altaria",
       "slug": "altaria",
@@ -1447,6 +1472,30 @@
       "sprite_path": "images/pokemon/334-m.png"
     },
     {
+      "national_dex": 335,
+      "name": "Zangoose",
+      "slug": "zangoose",
+      "page_url": "https://www.serebii.net/pokedex-champions/zangoose/",
+      "types": [
+        "normal"
+      ],
+      "sprite": "https://www.serebii.net/pokemonhome/pokemon/small/335.png",
+      "is_mega": false,
+      "sprite_path": "images/pokemon/335.png"
+    },
+    {
+      "national_dex": 336,
+      "name": "Seviper",
+      "slug": "seviper",
+      "page_url": "https://www.serebii.net/pokedex-champions/seviper/",
+      "types": [
+        "poison"
+      ],
+      "sprite": "https://www.serebii.net/pokemonhome/pokemon/small/336.png",
+      "is_mega": false,
+      "sprite_path": "images/pokemon/336.png"
+    },
+    {
       "national_dex": 350,
       "name": "Milotic",
       "slug": "milotic",
@@ -1469,6 +1518,18 @@
       "sprite": "https://www.serebii.net/pokemonhome/pokemon/small/351.png",
       "is_mega": false,
       "sprite_path": "images/pokemon/351.png"
+    },
+    {
+      "national_dex": 352,
+      "name": "Kecleon",
+      "slug": "kecleon",
+      "page_url": "https://www.serebii.net/pokedex-champions/kecleon/",
+      "types": [
+        "normal"
+      ],
+      "sprite": "https://www.serebii.net/pokemonhome/pokemon/small/352.png",
+      "is_mega": false,
+      "sprite_path": "images/pokemon/352.png"
     },
     {
       "national_dex": 354,
@@ -1631,6 +1692,94 @@
       "sprite": "https://www.serebii.net/pokemonhome/pokemon/small/376-m.png",
       "is_mega": true,
       "sprite_path": "images/pokemon/376-m.png"
+    },
+    {
+      "national_dex": 377,
+      "name": "Regirock",
+      "slug": "regirock",
+      "page_url": "https://www.serebii.net/pokedex-champions/regirock/",
+      "types": [
+        "rock"
+      ],
+      "sprite": "https://www.serebii.net/pokemonhome/pokemon/small/377.png",
+      "is_mega": false,
+      "sprite_path": "images/pokemon/377.png"
+    },
+    {
+      "national_dex": 378,
+      "name": "Regice",
+      "slug": "regice",
+      "page_url": "https://www.serebii.net/pokedex-champions/regice/",
+      "types": [
+        "ice"
+      ],
+      "sprite": "https://www.serebii.net/pokemonhome/pokemon/small/378.png",
+      "is_mega": false,
+      "sprite_path": "images/pokemon/378.png"
+    },
+    {
+      "national_dex": 379,
+      "name": "Registeel",
+      "slug": "registeel",
+      "page_url": "https://www.serebii.net/pokedex-champions/registeel/",
+      "types": [
+        "steel"
+      ],
+      "sprite": "https://www.serebii.net/pokemonhome/pokemon/small/379.png",
+      "is_mega": false,
+      "sprite_path": "images/pokemon/379.png"
+    },
+    {
+      "national_dex": 380,
+      "name": "Latias",
+      "slug": "latias",
+      "page_url": "https://www.serebii.net/pokedex-champions/latias/",
+      "types": [
+        "dragon",
+        "psychic"
+      ],
+      "sprite": "https://www.serebii.net/pokemonhome/pokemon/small/380.png",
+      "is_mega": false,
+      "sprite_path": "images/pokemon/380.png"
+    },
+    {
+      "national_dex": 380,
+      "name": "Mega Latias",
+      "slug": "latias",
+      "page_url": "https://www.serebii.net/pokedex-champions/latias/",
+      "types": [
+        "dragon",
+        "psychic"
+      ],
+      "sprite": "https://www.serebii.net/pokemonhome/pokemon/small/380-m.png",
+      "is_mega": true,
+      "sprite_path": "images/pokemon/380-m.png"
+    },
+    {
+      "national_dex": 381,
+      "name": "Latios",
+      "slug": "latios",
+      "page_url": "https://www.serebii.net/pokedex-champions/latios/",
+      "types": [
+        "dragon",
+        "psychic"
+      ],
+      "sprite": "https://www.serebii.net/pokemonhome/pokemon/small/381.png",
+      "is_mega": false,
+      "sprite_path": "images/pokemon/381.png"
+    },
+    {
+      "national_dex": 381,
+      "name": "Mega Latios",
+      "slug": "latios",
+      "page_url": "https://www.serebii.net/pokedex-champions/latios/",
+      "types": [
+        "dragon",
+        "psychic"
+      ],
+      "sprite": "https://www.serebii.net/pokemonhome/pokemon/small/381-m.png",
+      "is_mega": true,
+      "sprite_path": "images/pokemon/381-m.png"
     },
     {
       "national_dex": 389,
@@ -1990,6 +2139,18 @@
       "sprite_path": "images/pokemon/473.png"
     },
     {
+      "national_dex": 474,
+      "name": "Porygon-Z",
+      "slug": "porygon-z",
+      "page_url": "https://www.serebii.net/pokedex-champions/porygon-z/",
+      "types": [
+        "normal"
+      ],
+      "sprite": "https://www.serebii.net/pokemonhome/pokemon/small/474.png",
+      "is_mega": false,
+      "sprite_path": "images/pokemon/474.png"
+    },
+    {
       "national_dex": 475,
       "name": "Gallade",
       "slug": "gallade",
@@ -2079,6 +2240,18 @@
       "sprite": "https://www.serebii.net/pokemonhome/pokemon/small/485-m.png",
       "is_mega": true,
       "sprite_path": "images/pokemon/485-m.png"
+    },
+    {
+      "national_dex": 486,
+      "name": "Regigigas",
+      "slug": "regigigas",
+      "page_url": "https://www.serebii.net/pokedex-champions/regigigas/",
+      "types": [
+        "normal"
+      ],
+      "sprite": "https://www.serebii.net/pokemonhome/pokemon/small/486.png",
+      "is_mega": false,
+      "sprite_path": "images/pokemon/486.png"
     },
     {
       "national_dex": 497,
@@ -2505,6 +2678,18 @@
       "sprite_path": "images/pokemon/614.png"
     },
     {
+      "national_dex": 615,
+      "name": "Cryogonal",
+      "slug": "cryogonal",
+      "page_url": "https://www.serebii.net/pokedex-champions/cryogonal/",
+      "types": [
+        "ice"
+      ],
+      "sprite": "https://www.serebii.net/pokemonhome/pokemon/small/615.png",
+      "is_mega": false,
+      "sprite_path": "images/pokemon/615.png"
+    },
+    {
       "national_dex": 618,
       "name": "Stunfisk",
       "slug": "stunfisk",
@@ -2581,6 +2766,45 @@
       "sprite": "https://www.serebii.net/pokemonhome/pokemon/small/637.png",
       "is_mega": false,
       "sprite_path": "images/pokemon/637.png"
+    },
+    {
+      "national_dex": 638,
+      "name": "Cobalion",
+      "slug": "cobalion",
+      "page_url": "https://www.serebii.net/pokedex-champions/cobalion/",
+      "types": [
+        "steel",
+        "fighting"
+      ],
+      "sprite": "https://www.serebii.net/pokemonhome/pokemon/small/638.png",
+      "is_mega": false,
+      "sprite_path": "images/pokemon/638.png"
+    },
+    {
+      "national_dex": 639,
+      "name": "Terrakion",
+      "slug": "terrakion",
+      "page_url": "https://www.serebii.net/pokedex-champions/terrakion/",
+      "types": [
+        "rock",
+        "fighting"
+      ],
+      "sprite": "https://www.serebii.net/pokemonhome/pokemon/small/639.png",
+      "is_mega": false,
+      "sprite_path": "images/pokemon/639.png"
+    },
+    {
+      "national_dex": 640,
+      "name": "Virizion",
+      "slug": "virizion",
+      "page_url": "https://www.serebii.net/pokedex-champions/virizion/",
+      "types": [
+        "grass",
+        "fighting"
+      ],
+      "sprite": "https://www.serebii.net/pokemonhome/pokemon/small/640.png",
+      "is_mega": false,
+      "sprite_path": "images/pokemon/640.png"
     },
     {
       "national_dex": 652,
@@ -3710,6 +3934,30 @@
       "sprite_path": "images/pokemon/887.png"
     },
     {
+      "national_dex": 894,
+      "name": "Regieleki",
+      "slug": "regieleki",
+      "page_url": "https://www.serebii.net/pokedex-champions/regieleki/",
+      "types": [
+        "electric"
+      ],
+      "sprite": "https://www.serebii.net/pokemonhome/pokemon/small/894.png",
+      "is_mega": false,
+      "sprite_path": "images/pokemon/894.png"
+    },
+    {
+      "national_dex": 895,
+      "name": "Regidrago",
+      "slug": "regidrago",
+      "page_url": "https://www.serebii.net/pokedex-champions/regidrago/",
+      "types": [
+        "dragon"
+      ],
+      "sprite": "https://www.serebii.net/pokemonhome/pokemon/small/895.png",
+      "is_mega": false,
+      "sprite_path": "images/pokemon/895.png"
+    },
+    {
       "national_dex": 899,
       "name": "Wyrdeer",
       "slug": "wyrdeer",
@@ -3927,6 +4175,19 @@
       "sprite_path": "images/pokemon/943.png"
     },
     {
+      "national_dex": 945,
+      "name": "Grafaiai",
+      "slug": "grafaiai",
+      "page_url": "https://www.serebii.net/pokedex-champions/grafaiai/",
+      "types": [
+        "poison",
+        "normal"
+      ],
+      "sprite": "https://www.serebii.net/pokemonhome/pokemon/small/945.png",
+      "is_mega": false,
+      "sprite_path": "images/pokemon/945.png"
+    },
+    {
       "national_dex": 952,
       "name": "Scovillain",
       "slug": "scovillain",
@@ -4040,6 +4301,19 @@
       "sprite_path": "images/pokemon/972.png"
     },
     {
+      "national_dex": 973,
+      "name": "Flamigo",
+      "slug": "flamigo",
+      "page_url": "https://www.serebii.net/pokedex-champions/flamigo/",
+      "types": [
+        "flying",
+        "fighting"
+      ],
+      "sprite": "https://www.serebii.net/pokemonhome/pokemon/small/973.png",
+      "is_mega": false,
+      "sprite_path": "images/pokemon/973.png"
+    },
+    {
       "national_dex": 977,
       "name": "Dondozo",
       "slug": "dondozo",
@@ -4062,6 +4336,7 @@
       ],
       "sprite": "https://www.serebii.net/pokemonhome/pokemon/small/978.png",
       "is_mega": false,
+      "form_name": "Curly Form",
       "sprite_path": "images/pokemon/978.png"
     },
     {
@@ -4075,6 +4350,7 @@
       ],
       "sprite": "https://www.serebii.net/pokemonhome/pokemon/small/978-m.png",
       "is_mega": true,
+      "form_name": "Curly Form",
       "sprite_path": "images/pokemon/978-m.png"
     },
     {
@@ -4088,6 +4364,7 @@
       ],
       "sprite": "https://www.serebii.net/pokemonhome/pokemon/small/978-md.png",
       "is_mega": true,
+      "form_name": "Droopy Form",
       "sprite_path": "images/pokemon/978-md.png"
     },
     {
@@ -4101,6 +4378,7 @@
       ],
       "sprite": "https://www.serebii.net/pokemonhome/pokemon/small/978-ms.png",
       "is_mega": true,
+      "form_name": "Stretchy Form",
       "sprite_path": "images/pokemon/978-ms.png"
     },
     {
@@ -4219,6 +4497,34 @@
       "sprite": "https://www.serebii.net/pokemonhome/pokemon/small/1019.png",
       "is_mega": false,
       "sprite_path": "images/pokemon/1019.png"
+    },
+    {
+      "national_dex": 978,
+      "name": "Tatsugiri",
+      "slug": "tatsugiri",
+      "page_url": "https://www.serebii.net/pokedex-champions/tatsugiri/",
+      "types": [
+        "dragon",
+        "water"
+      ],
+      "sprite": "https://www.serebii.net/pokemonhome/pokemon/small/978-d.png",
+      "is_mega": false,
+      "form_name": "Droopy Form",
+      "sprite_path": "images/pokemon/978-d.png"
+    },
+    {
+      "national_dex": 978,
+      "name": "Tatsugiri",
+      "slug": "tatsugiri",
+      "page_url": "https://www.serebii.net/pokedex-champions/tatsugiri/",
+      "types": [
+        "dragon",
+        "water"
+      ],
+      "sprite": "https://www.serebii.net/pokemonhome/pokemon/small/978-s.png",
+      "is_mega": false,
+      "form_name": "Stretchy Form",
+      "sprite_path": "images/pokemon/978-s.png"
     }
   ]
 }
